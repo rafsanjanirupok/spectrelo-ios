@@ -1,0 +1,58 @@
+# Runs in the public build project (mobile/scripts/publish-ios.sh puts it there). It makes an unsigned IPA: nothing
+# secret is needed, and it is signed when it is installed.
+name: ipa
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  ipa:
+    # The newest Xcode is preferred (ipa-27); its Macs are few, so the standard ones build a spare (ipa-26, same glass).
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { on: xcode-27, xcode: Xcode_27.2, name: ipa-27 }
+          - { on: macos-latest, xcode: Xcode_26.6, name: ipa-26 }
+          - { on: macos-26-intel, xcode: Xcode_26.6, name: ipa-26-intel } # its own queue, for when the others are full
+    runs-on: ${{ matrix.on }}
+    timeout-minutes: 40
+    env:
+      DEVELOPER_DIR: /Applications/${{ matrix.xcode }}.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build
+        run: |
+          set -euo pipefail
+          mkdir -p web && tar -xzf pages.tgz -C web
+          cd mobile && npm ci --ignore-scripts --no-audit --no-fund && npx cap sync ios
+          sed -i '' 's/\.iOS(\.v18)/.iOS("18.0")/' ios/App/CapApp-SPM/Package.swift # Capacitor writes a name its own tools version does not know
+          cd ios/App
+          for scheme in App Admin; do
+            xcodebuild -project App.xcodeproj -scheme $scheme -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
+              -derivedDataPath build CURRENT_PROJECT_VERSION=${{ github.run_number }} CODE_SIGNING_ALLOWED=NO > $scheme.log 2>&1 \
+              || { grep -E "error:|BUILD FAILED" $scheme.log | sort -u | head -60; tail -15 $scheme.log; exit 1; }
+            grep -E "warning:" $scheme.log | grep -E "/App/(App|Shared|FocusWidget|Admin|AdminWidget)/" | sort -u | head -20 || true
+          done
+          PRODUCTS=build/Build/Products/Release-iphoneos
+          APP=$PRODUCTS/App.app
+          test -s "$APP/public/index.html" && test -s "$APP/PlugIns/FocusWidget.appex/verses.json" && test -s "$APP/PlugIns/FocusWidget.appex/amiri_arabic.ttf"
+          test -d "$PRODUCTS/Admin.app/PlugIns/AdminWidget.appex" && test ! -e "$PRODUCTS/Admin.app/public"
+          # Without this the buttons on the Lock Screen and in the widgets do nothing.
+          ls -d "$APP/Metadata.appintents" "$APP/PlugIns/FocusWidget.appex/Metadata.appintents" "$PRODUCTS/Admin.app/PlugIns/AdminWidget.appex/Metadata.appintents"
+          pack() { # <app> <widget> <rights> <file>: a plain copy, and one that names the folder shared with its widgets
+            /usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' -c 'Print CFBundleShortVersionString' -c 'Print CFBundleVersion' -c 'Print DTSDKName' "$PRODUCTS/$1.app/Info.plist"
+            rm -rf out/Payload && mkdir -p out/Payload && cp -R "$PRODUCTS/$1.app" out/Payload/
+            (cd out && zip -qry -9 "$4-plain.ipa" Payload)
+            find "out/Payload/$1.app/Frameworks" -maxdepth 1 -mindepth 1 -exec codesign -f -s - {} \; 2>/dev/null || true
+            codesign -f -s - --entitlements "$3" "out/Payload/$1.app/PlugIns/$2.appex"
+            codesign -f -s - --entitlements "$3" "out/Payload/$1.app"
+            codesign --verify --deep "out/Payload/$1.app" && codesign -d --entitlements - "out/Payload/$1.app" 2>/dev/null | grep -a group
+            (cd out && zip -qry -9 "$4.ipa" Payload)
+          }
+          pack App FocusWidget App/App.entitlements Spectrelo
+          pack Admin AdminWidget Admin/Admin.entitlements Spectrelo-Admin
+          rm -rf out/Payload && ls -lh out
+      - uses: actions/upload-artifact@v4
+        with: { name: "${{ matrix.name }}", path: mobile/ios/App/out/*.ipa, retention-days: 7, compression-level: 0 }

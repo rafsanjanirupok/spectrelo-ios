@@ -1,0 +1,29 @@
+{
+  "name": "spectrelo-mobile",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Spectrelo Android app (Capacitor 8). The web UI comes from ../web/dist.",
+  "type": "module",
+  "scripts": {
+    "icons": "node scripts/make-android-icons.mjs",
+    "widget-assets": "node scripts/gen-widget-assets.mjs",
+    "sync": "cap sync android",
+    "build:apk": "bash scripts/build-apk.sh",
+    "open": "cap open android"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.6.0",
+    "@capacitor/app": "8.1.2",
+    "@capacitor/core": "8.6.0",
+    "@capacitor/haptics": "8.0.2",
+    "@capacitor/ios": "8.6.0",
+    "@capacitor/local-notifications": "8.3.1",
+    "@capacitor/network": "8.0.1",
+    "@capacitor/splash-screen": "8.0.2",
+    "@capacitor/status-bar": "8.0.4"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.6.0",
+    "typescript": "5.9.3"
+  }
+}
