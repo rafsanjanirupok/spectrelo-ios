@@ -1,0 +1,152 @@
+(function () {
+  'use strict'
+  var port = window.__book.port
+  delete window.__book
+  var slides = [], at = 0, zoom = 1, saying = true, scores = {}, still = false
+  var stage, page, body, strip, line, extra
+  var tell = function (m) { port.postMessage(m) }
+  // The one way out that the frame's policy does not know: calls from browser to browser. No book needs them.
+  ;['RTCPeerConnection', 'webkitRTCPeerConnection', 'RTCDataChannel', 'WebTransport'].forEach(function (name) { try { delete window[name] } catch (e) { window[name] = undefined } })
+  // A frame with no origin has no storage, and asking for it is an error: a book that does so gets one that lasts while it is open.
+  ;['localStorage', 'sessionStorage'].forEach(function (name) {
+    var kept = {}
+    try {
+      Object.defineProperty(window, name, { configurable: true, value: { getItem: function (k) { return k in kept ? kept[k] : null }, setItem: function (k, v) { kept[k] = String(v) }, removeItem: function (k) { delete kept[k] }, clear: function () { kept = {} } } })
+    } catch (e) { /* as it is */ }
+  })
+
+  /**
+   * The one place that decides a slide's size, with the rules of the owner's own page. On a small screen the slide is laid
+   * out again (class fl, the book's own style) at a readable size, and scrolls; else the whole 1920 x 1080 is made to fit.
+   */
+  function fit() {
+    if (!body) return
+    var w = stage.clientWidth, h = stage.clientHeight
+    if (!w || !h) return
+    var s = Math.min(w / 1920, h / 1080), land = w > 1.25 * h, small = s < 0.42
+    body.classList.toggle('fl', small)
+    body.classList.toggle('land', small && land)
+    if (small) {
+      var q = (land ? 0.46 : Math.min(0.62, Math.max(0.44, w / 780))) * zoom, W = w / q, H = h / q
+      body.style.cssText = 'width:' + W + 'px;height:' + H + 'px;transform:scale(' + q + ');--bf:' + Math.min((W - 60) / 1106, land ? (H - 74) / 516 : 9).toFixed(3) + ';--q:' + q.toFixed(4) + ';--tall:' + Math.round(Math.max(900, H - 190)) + 'px;--pic:' + Math.min(1, (W - 60) / 740).toFixed(3) + ';--cw:' + Math.round(Math.min(W * 0.64, (H - 66) * 1.8667)) + 'px'
+      page.style.cssText = 'width:' + w + 'px;height:' + h + 'px'
+    } else {
+      s *= zoom
+      body.style.cssText = 'transform:scale(' + s + ')'
+      page.style.cssText = 'width:' + Math.round(1920 * s) + 'px;height:' + Math.round(1080 * s) + 'px'
+    }
+  }
+
+  var steps = function () { return body ? Array.prototype.slice.call(body.querySelectorAll('.fragment')) : [] }
+
+  /** all: with every step shown, as when it is reached by the contents, a swipe or from behind. */
+  function show(n, all) {
+    if (!slides[n]) return
+    at = n
+    body = document.createElement('div')
+    body.className = 'body'
+    body.innerHTML = slides[n] // programs in it never run this way; the questions of a quiz are read as text
+    page.replaceChildren(body)
+    stage.scrollTo(0, 0)
+    var say = body.querySelector('template.say')
+    line.innerHTML = say ? say.innerHTML : ''
+    strip.hidden = !saying || !line.textContent.trim()
+    fit()
+    body.scrollTop = 0
+    if (all) steps().forEach(function (s) { s.classList.add('visible') })
+    if (!still) {
+      var fade = page.animate([{ opacity: 0 }, { opacity: 1 }], 250)
+      setTimeout(function () { fade.cancel() }, 300) // where the browser holds animations back, the slide shows all the same
+    }
+    try {
+      // The owner's program says "const SIM", which is a name for every script here but not a part of window.
+      if (typeof SIM !== 'undefined') SIM.mount(body, function (quiz, score) { scores[quiz] = Math.max(score, scores[quiz] || 0); tell({ is: 'done', quiz: quiz, best: scores[quiz] }) }, scores, null)
+    } catch (e) { console.error(e) } // the slide itself can still be read
+    tell({ is: 'slide', slide: n + 1 })
+  }
+
+  function step(by) {
+    var all = steps(), next = by > 0 ? all.filter(function (s) { return !s.classList.contains('visible') })[0] : all.filter(function (s) { return s.classList.contains('visible') }).pop()
+    if (next) {
+      next.classList.toggle('visible', by > 0)
+      if (by > 0 && body.classList.contains('fl')) next.scrollIntoView({ block: 'nearest', behavior: still ? 'auto' : 'smooth' })
+    } else turn(by, by < 0)
+  }
+  function turn(by, all) {
+    if (slides[at + by]) show(at + by, all)
+    else tell({ is: 'edge', way: by })
+  }
+
+  port.onmessage = function (e) {
+    var m = e.data
+    if (m.do === 'chapter') {
+      slides = m.slides
+      scores = m.scores || scores
+      extra.textContent = m.css
+      show(m.at === 'last' ? slides.length - 1 : Math.min(slides.length, m.at) - 1, m.all)
+    } else if (m.do === 'go') show(m.slide - 1, true)
+    else if (m.do === 'step') step(m.by)
+    else if (m.do === 'zoom') { zoom = m.zoom; fit() }
+    else if (m.do === 'say') { saying = m.on; strip.hidden = !saying || !line.textContent.trim(); fit() }
+    else if (m.do === 'dark') document.documentElement.style.background = m.dark ? '#101014' : '#e9e9ef'
+  }
+
+  var own = 'a,button,input,select,textarea,label,summary,.board,.quiz,.zd,.tb,[data-a],[data-i],[data-s],[data-p],[data-q],[role=button],#book-say'
+  addEventListener('DOMContentLoaded', function () {
+    stage = document.getElementById('book-stage'); page = document.getElementById('book-page'); strip = document.getElementById('book-say'); extra = document.getElementById('book-chapter')
+    // The sentence under the slide stands apart (a shadow root): the chapter's style is for its slides, and has the same class names.
+    var root = strip.attachShadow({ mode: 'open' }), look = document.createElement('style')
+    look.textContent = 'p{margin:0}.an{margin-top:4px}b{color:#ffd36b}button{margin-inline-start:6px;min-height:40px;padding:4px 14px;border:1px solid #ffffff80;border-radius:10px;font:inherit;color:#fff;background:#ffffff1f;cursor:pointer}button:focus-visible{outline:2px solid #ffd36b}[hidden]{display:none}'
+    line = document.createElement('div')
+    root.append(look, line)
+    line.addEventListener('click', function (e) { // "show the answer"
+      var ask = e.target.closest('button'), answer = line.querySelector('.an')
+      if (ask && answer) { answer.hidden = false; ask.hidden = true; strip.scrollTop = strip.scrollHeight }
+    })
+    still = matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (window.ResizeObserver) new ResizeObserver(fit).observe(stage)
+    else addEventListener('resize', fit)
+    // Drawings write with the fonts at once, so these are there first; a second and a half at most.
+    var known = document.fonts ? Promise.all(Array.from(document.fonts, function (f) { return f.load() })) : null, told = false
+    var ready = function () { if (!told) { told = true; tell({ is: 'ready' }) } }
+    if (known) known.then(ready, ready)
+    setTimeout(ready, known ? 1500 : 0)
+  })
+  ;['contextmenu', 'copy', 'cut', 'dragstart'].forEach(function (name) { addEventListener(name, function (e) { e.preventDefault() }, true) })
+  // Where it really happened: a circuit board keeps its boxes in a shadow root, and e.target is then only the board.
+  var typing = function (e, what) { var el = e.composedPath()[0]; return !!(el && el.closest && el.closest(what)) }
+  addEventListener('selectstart', function (e) { if (!typing(e, 'input,textarea')) e.preventDefault() }, true)
+  addEventListener('keydown', function (e) {
+    if ((e.ctrlKey || e.metaKey) && /^[psc]$/i.test(e.key)) return e.preventDefault()
+    if (e.altKey || e.ctrlKey || e.metaKey || e.defaultPrevented || typing(e, 'input,textarea,select')) return
+    var by = { ArrowRight: 1, PageDown: 1, ArrowLeft: -1, PageUp: -1 }[e.key]
+    if (e.key === ' ' && !(e.target.closest && e.target.closest(own))) by = e.shiftKey ? -1 : 1
+    if (!by) return
+    e.preventDefault()
+    step(by)
+  })
+
+  // A swipe turns the slide, never one that began on a slider, a drawing board or something that scrolls sideways by itself.
+  var from = null, swiped = 0
+  addEventListener('touchstart', function (e) {
+    var t = e.touches[0]
+    from = e.touches.length > 1 || e.target.closest('input,.board,.zd,.tb') || sideways(e.target) ? null : { x: t.clientX, y: t.clientY }
+  }, { passive: true })
+  addEventListener('touchend', function (e) {
+    if (!from) return
+    var dx = e.changedTouches[0].clientX - from.x, dy = e.changedTouches[0].clientY - from.y
+    from = null
+    if (Math.abs(dx) <= 56 || Math.abs(dx) < 2 * Math.abs(dy)) return
+    swiped = Date.now()
+    turn(dx < 0 ? 1 : -1, true)
+  }, { passive: true })
+  function sideways(el) {
+    for (; el && el !== document.body; el = el.parentElement) if (el.scrollWidth > el.clientWidth + 1 && /auto|scroll/.test(getComputedStyle(el).overflowX)) return true
+    return false
+  }
+  addEventListener('click', function (e) {
+    if (e.target.closest('a')) e.preventDefault() // no address opens from here
+    if (Date.now() - swiped < 500 || e.defaultPrevented || !page.contains(e.target) && e.target !== stage || e.target.closest(own)) return
+    step(1)
+  })
+})()

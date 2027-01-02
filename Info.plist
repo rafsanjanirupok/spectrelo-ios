@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CADisableMinimumFrameDurationOnPhone</key><true/>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>CFBundleDisplayName</key><string>Spectrelo</string>
+	<key>CFBundleExecutable</key><string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key><string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+	<key>CFBundleLocalizations</key><array><string>en</string><string>bn</string><string>ar</string></array>
+	<key>CFBundleName</key><string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<key>CFBundleShortVersionString</key><string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key><string>$(CURRENT_PROJECT_VERSION)</string>
+	<!-- Not a secret: every installed app shows it ("Spectrelo iPhone" in Google Cloud). -->
+	<key>GoogleClientID</key><string>207774527465-k97cfa5h5bodr9tj9ijdbi0p58vgtr3v.apps.googleusercontent.com</string>
+	<!-- The website's id, which the server checks the answer against. Public as well. -->
+	<key>GoogleServerClientID</key><string>207774527465-lv9jsbccheavmjs36kvrq7eo42vluh60.apps.googleusercontent.com</string>
+	<key>ITSAppUsesNonExemptEncryption</key><false/>
+	<key>LSRequiresIPhoneOS</key><true/>
+	<!-- Shows the app's own start and scrolling numbers at the end of Settings. Goes when this app replaces the older one. -->
+	<key>SpectreloTrial</key><true/>
+	<!-- Asked for only when "Scan pages" is tapped. -->
+	<key>NSMicrophoneUsageDescription</key><string>To record a lecture, a voice note for your class, or your answer in oral exam practice, and to speak in a live class, when you ask for it.</string>
+	<key>NSSpeechRecognitionUsageDescription</key><string>To turn your recorded answer into words on this phone when you ask for it.</string>
+	<key>NSCameraUsageDescription</key><string>To photograph pages of your notes and answers, and to be seen in a live class when you switch it on.</string>
+	<key>NSSupportsLiveActivities</key><true/>
+	<key>UIAppFonts</key>
+	<array>
+		<string>Inter-Regular.ttf</string><string>Inter-Medium.ttf</string><string>Inter-SemiBold.ttf</string><string>Inter-Bold.ttf</string>
+		<string>IBMPlexSansArabic-Regular.ttf</string><string>IBMPlexSansArabic-Medium.ttf</string><string>IBMPlexSansArabic-SemiBold.ttf</string><string>IBMPlexSansArabic-Bold.ttf</string>
+		<string>Kalpurush.ttf</string><string>Amiri-Regular.ttf</string>
+	</array>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key><true/>
+	</dict>
+	<!-- A lesson's video goes on in the small window, and its sound with it. -->
+	<key>UIBackgroundModes</key><array><string>audio</string></array>
+	<key>UILaunchScreen</key>
+	<dict><key>UIColorName</key><string>LaunchBackground</string></dict>
+	<key>UISupportedInterfaceOrientations</key>
+	<array><string>UIInterfaceOrientationPortrait</string><string>UIInterfaceOrientationLandscapeLeft</string><string>UIInterfaceOrientationLandscapeRight</string></array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array><string>UIInterfaceOrientationPortrait</string><string>UIInterfaceOrientationPortraitUpsideDown</string><string>UIInterfaceOrientationLandscapeLeft</string><string>UIInterfaceOrientationLandscapeRight</string></array>
+</dict>
+</plist>

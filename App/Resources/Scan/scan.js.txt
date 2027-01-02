@@ -1,0 +1,23 @@
+// Reads the words of a page's picture on the phone, with the engine the website uses for scans (tesseract). Every file it
+// needs lies in the app; nothing is fetched from anywhere else and no picture leaves the phone.
+let engine, tongue
+const marks = /[\u200e\u200f\u202a-\u202e\u2066-\u2069]/g
+
+async function start(langs) {
+  if (engine && tongue === langs) return
+  await stop()
+  engine = await Tesseract.createWorker(langs, 1, { workerPath: new URL('worker.js', location).href, corePath: new URL('core.js', location).href, langPath: location.origin + '/lang', gzip: true, workerBlobURL: false, cacheMethod: 'none' })
+  await engine.setParameters({ preserve_interword_spaces: '1' })
+  tongue = langs
+}
+async function stop() { const e = engine; engine = tongue = undefined; if (e) await e.terminate() }
+
+/** The words, how sure the engine is of them (nothing for an empty page), and those worth a look with their places in the picture. */
+async function read(url, every) {
+  const { data } = await engine.recognize(url, {}, { text: true, blocks: true })
+  const words = (data.blocks || []).flatMap((b) => b.paragraphs.flatMap((p) => p.lines.flatMap((l) => l.words))).filter((w) => w.text.trim())
+  const text = data.text.replace(marks, '').replace(/\r\n?/g, '\n').replace(/[ \t\f\v]+/g, ' ').replace(/ *\n */g, '\n').replace(/\n{3,}/g, '\n\n').trim().slice(0, 60000)
+  const box = (w) => [w.bbox.x0, w.bbox.y0, w.bbox.x1, w.bbox.y1], word = (w) => ({ word: w.text.replace(marks, '').trim(), sure: Math.round(w.confidence), at: box(w) })
+  if (every) return { words: words.map(word) }
+  return { text, sure: text ? Math.max(0, Math.min(100, data.confidence)) : null, doubts: words.filter((w) => w.confidence < 70).map(word) }
+}

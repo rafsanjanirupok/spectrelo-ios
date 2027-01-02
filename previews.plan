@@ -1,0 +1,4 @@
+SCREENS="today"
+FILMS=""
+TESTS="-:test112NewPagesLanguages -:test113OtherLevels -:test116NamesFirst -:test49NextStepAndOwnSearch"
+PAD="-:test116NamesFirst"
