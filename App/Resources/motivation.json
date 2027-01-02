@@ -1,0 +1,3653 @@
+{
+ "verses": [
+  {
+   "surah": {
+    "en": "Ash-Sharh",
+    "ar": "الشرح"
+   },
+   "ref": "94:5–6",
+   "ar": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+   "en": "So surely with hardship comes ease. Surely with hardship comes ease.",
+   "bn": "নিশ্চয়ই কষ্টের সাথে স্বস্তি আছে। নিশ্চয়ই কষ্টের সাথে স্বস্তি আছে।"
+  },
+  {
+   "surah": {
+    "en": "Al-Baqarah",
+    "ar": "البقرة"
+   },
+   "ref": "2:286",
+   "ar": "لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا",
+   "en": "Allah does not burden a soul beyond what it can bear.",
+   "bn": "আল্লাহ কাউকে তার সাধ্যের বাইরে দায়িত্ব দেন না।"
+  },
+  {
+   "surah": {
+    "en": "Ta-Ha",
+    "ar": "طه"
+   },
+   "ref": "20:114",
+   "ar": "وَقُل رَّبِّ زِدْنِي عِلْمًا",
+   "en": "And say: My Lord, increase me in knowledge.",
+   "bn": "আর বলো: হে আমার রব, আমার জ্ঞান বাড়িয়ে দিন।"
+  },
+  {
+   "surah": {
+    "en": "Al-Baqarah",
+    "ar": "البقرة"
+   },
+   "ref": "2:153",
+   "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا اسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+   "en": "O you who believe, seek help through patience and prayer. Indeed, Allah is with the patient.",
+   "bn": "হে মুমিনগণ, ধৈর্য ও সালাতের মাধ্যমে সাহায্য চাও। নিশ্চয়ই আল্লাহ ধৈর্যশীলদের সাথে আছেন।"
+  },
+  {
+   "surah": {
+    "en": "Ar-Ra‘d",
+    "ar": "الرعد"
+   },
+   "ref": "13:28",
+   "ar": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+   "en": "Surely in the remembrance of Allah do hearts find rest.",
+   "bn": "জেনে রাখো, আল্লাহর স্মরণেই হৃদয় প্রশান্তি পায়।"
+  },
+  {
+   "surah": {
+    "en": "Az-Zumar",
+    "ar": "الزمر"
+   },
+   "ref": "39:53",
+   "ar": "لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ",
+   "en": "Do not despair of the mercy of Allah.",
+   "bn": "আল্লাহর রহমত থেকে নিরাশ হয়ো না।"
+  },
+  {
+   "surah": {
+    "en": "Al ‘Imran",
+    "ar": "آل عمران"
+   },
+   "ref": "3:139",
+   "ar": "وَلَا تَهِنُوا وَلَا تَحْزَنُوا وَأَنتُمُ الْأَعْلَوْنَ إِن كُنتُم مُّؤْمِنِينَ",
+   "en": "Do not lose heart and do not grieve; you will have the upper hand if you are believers.",
+   "bn": "তোমরা দুর্বল হয়ো না, দুঃখও কোরো না; তোমরাই বিজয়ী হবে, যদি তোমরা মুমিন হও।"
+  },
+  {
+   "surah": {
+    "en": "Al-Mujadilah",
+    "ar": "المجادلة"
+   },
+   "ref": "58:11",
+   "ar": "يَرْفَعِ اللَّهُ الَّذِينَ آمَنُوا مِنكُمْ وَالَّذِينَ أُوتُوا الْعِلْمَ دَرَجَاتٍ",
+   "en": "Allah raises in rank those of you who believe and those given knowledge.",
+   "bn": "তোমাদের মধ্যে যারা ঈমান এনেছে এবং যাদের জ্ঞান দেওয়া হয়েছে, আল্লাহ তাদের মর্যাদা উঁচু করবেন।"
+  },
+  {
+   "surah": {
+    "en": "Al-‘Alaq",
+    "ar": "العلق"
+   },
+   "ref": "96:1",
+   "ar": "اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ",
+   "en": "Read in the name of your Lord who created.",
+   "bn": "পড়ো তোমার রবের নামে, যিনি সৃষ্টি করেছেন।"
+  },
+  {
+   "surah": {
+    "en": "Yusuf",
+    "ar": "يوسف"
+   },
+   "ref": "12:87",
+   "ar": "وَلَا تَيْأَسُوا مِن رَّوْحِ اللَّهِ",
+   "en": "And do not lose hope of relief from Allah.",
+   "bn": "আর আল্লাহর রহমত থেকে নিরাশ হয়ো না।"
+  },
+  {
+   "surah": {
+    "en": "Al-‘Ankabut",
+    "ar": "العنكبوت"
+   },
+   "ref": "29:69",
+   "ar": "وَالَّذِينَ جَاهَدُوا فِينَا لَنَهْدِيَنَّهُمْ سُبُلَنَا",
+   "en": "Those who strive for Us, We will surely guide them to Our ways.",
+   "bn": "যারা আমার পথে প্রচেষ্টা চালায়, আমি অবশ্যই তাদের আমার পথে পরিচালিত করব।"
+  },
+  {
+   "surah": {
+    "en": "An-Najm",
+    "ar": "النجم"
+   },
+   "ref": "53:39",
+   "ar": "وَأَن لَّيْسَ لِلْإِنسَانِ إِلَّا مَا سَعَىٰ",
+   "en": "And that a person will have only what they strive for.",
+   "bn": "আর মানুষ তা-ই পায়, যার জন্য সে চেষ্টা করে।"
+  },
+  {
+   "surah": {
+    "en": "Al-Baqarah",
+    "ar": "البقرة"
+   },
+   "ref": "2:216",
+   "ar": "وَعَسَىٰ أَن تَكْرَهُوا شَيْئًا وَهُوَ خَيْرٌ لَّكُمْ",
+   "en": "Perhaps you dislike something while it is good for you.",
+   "bn": "হতে পারে তোমরা কোনো কিছু অপছন্দ করো, অথচ তা তোমাদের জন্য কল্যাণকর।"
+  },
+  {
+   "surah": {
+    "en": "At-Talaq",
+    "ar": "الطلاق"
+   },
+   "ref": "65:3",
+   "ar": "وَمَن يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
+   "en": "Whoever relies on Allah, He is enough for them.",
+   "bn": "যে আল্লাহর ওপর ভরসা করে, তাঁর জন্য আল্লাহই যথেষ্ট।"
+  },
+  {
+   "surah": {
+    "en": "Al-Baqarah",
+    "ar": "البقرة"
+   },
+   "ref": "2:152",
+   "ar": "فَاذْكُرُونِي أَذْكُرْكُمْ",
+   "en": "So remember Me; I will remember you.",
+   "bn": "সুতরাং তোমরা আমাকে স্মরণ করো, আমিও তোমাদের স্মরণ করব।"
+  },
+  {
+   "surah": {
+    "en": "Al ‘Imran",
+    "ar": "آل عمران"
+   },
+   "ref": "3:159",
+   "ar": "فَإِذَا عَزَمْتَ فَتَوَكَّلْ عَلَى اللَّهِ",
+   "en": "When you have made up your mind, rely on Allah.",
+   "bn": "যখন তুমি সিদ্ধান্ত নেবে, তখন আল্লাহর ওপর ভরসা করো।"
+  },
+  {
+   "surah": {
+    "en": "At-Talaq",
+    "ar": "الطلاق"
+   },
+   "ref": "65:2–3",
+   "ar": "وَمَن يَتَّقِ اللَّهَ يَجْعَل لَّهُ مَخْرَجًا ۝ وَيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُ",
+   "en": "Whoever is mindful of Allah, He will make a way out for them and provide for them from where they never expected.",
+   "bn": "যে আল্লাহকে ভয় করে, আল্লাহ তার জন্য পথ বের করে দেন এবং তাকে এমন জায়গা থেকে রিজিক দেন, যা সে কল্পনাও করেনি।"
+  },
+  {
+   "surah": {
+    "en": "At-Talaq",
+    "ar": "الطلاق"
+   },
+   "ref": "65:7",
+   "ar": "سَيَجْعَلُ اللَّهُ بَعْدَ عُسْرٍ يُسْرًا",
+   "en": "Allah will bring ease after hardship.",
+   "bn": "আল্লাহ কষ্টের পরে স্বস্তি দেবেন।"
+  },
+  {
+   "surah": {
+    "en": "Al-Baqarah",
+    "ar": "البقرة"
+   },
+   "ref": "2:186",
+   "ar": "وَإِذَا سَأَلَكَ عِبَادِي عَنِّي فَإِنِّي قَرِيبٌ",
+   "en": "When My servants ask you about Me, I am near.",
+   "bn": "যখন আমার বান্দারা তোমাকে আমার সম্পর্কে জিজ্ঞেস করে, আমি তো কাছেই আছি।"
+  },
+  {
+   "surah": {
+    "en": "Ghafir",
+    "ar": "غافر"
+   },
+   "ref": "40:60",
+   "ar": "وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ",
+   "en": "Your Lord says: Call on Me, and I will answer you.",
+   "bn": "তোমাদের রব বলেন: আমাকে ডাকো, আমি তোমাদের ডাকে সাড়া দেব।"
+  },
+  {
+   "surah": {
+    "en": "Al-Anfal",
+    "ar": "الأنفال"
+   },
+   "ref": "8:46",
+   "ar": "وَاصْبِرُوا ۚ إِنَّ اللَّهَ مَعَ الصَّابِرِينَ",
+   "en": "Be patient; Allah is with those who are patient.",
+   "bn": "ধৈর্য ধরো; নিশ্চয়ই আল্লাহ ধৈর্যশীলদের সাথে আছেন।"
+  },
+  {
+   "surah": {
+    "en": "An-Nahl",
+    "ar": "النحل"
+   },
+   "ref": "16:128",
+   "ar": "إِنَّ اللَّهَ مَعَ الَّذِينَ اتَّقَوا وَّالَّذِينَ هُم مُّحْسِنُونَ",
+   "en": "Allah is with those who are mindful of Him and those who do good.",
+   "bn": "নিশ্চয়ই আল্লাহ তাদের সাথে আছেন যারা তাকওয়া অবলম্বন করে এবং যারা সৎকর্মশীল।"
+  },
+  {
+   "surah": {
+    "en": "At-Tawbah",
+    "ar": "التوبة"
+   },
+   "ref": "9:40",
+   "ar": "لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا",
+   "en": "Do not grieve; Allah is with us.",
+   "bn": "দুঃখ কোরো না, নিশ্চয়ই আল্লাহ আমাদের সাথে আছেন।"
+  },
+  {
+   "surah": {
+    "en": "Ad-Duha",
+    "ar": "الضحى"
+   },
+   "ref": "93:3",
+   "ar": "مَا وَدَّعَكَ رَبُّكَ وَمَا قَلَىٰ",
+   "en": "Your Lord has not abandoned you, nor is He displeased with you.",
+   "bn": "তোমার রব তোমাকে পরিত্যাগ করেননি এবং তোমার প্রতি অসন্তুষ্টও হননি।"
+  },
+  {
+   "surah": {
+    "en": "Ad-Duha",
+    "ar": "الضحى"
+   },
+   "ref": "93:4",
+   "ar": "وَلَلْآخِرَةُ خَيْرٌ لَّكَ مِنَ الْأُولَىٰ",
+   "en": "What lies ahead is better for you than what has passed.",
+   "bn": "তোমার জন্য পরবর্তী সময় পূর্ববর্তী সময়ের চেয়ে উত্তম।"
+  },
+  {
+   "surah": {
+    "en": "Ad-Duha",
+    "ar": "الضحى"
+   },
+   "ref": "93:5",
+   "ar": "وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰ",
+   "en": "Your Lord will give you, and you will be well pleased.",
+   "bn": "তোমার রব অচিরেই তোমাকে এত দেবেন যে তুমি সন্তুষ্ট হয়ে যাবে।"
+  },
+  {
+   "surah": {
+    "en": "Al ‘Imran",
+    "ar": "آل عمران"
+   },
+   "ref": "3:200",
+   "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا اصْبِرُوا وَصَابِرُوا وَرَابِطُوا وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُفْلِحُونَ",
+   "en": "O you who believe, be patient, persevere, stand firm, and be mindful of Allah so that you may succeed.",
+   "bn": "হে মুমিনগণ, ধৈর্য ধরো, অবিচল থাকো, দৃঢ় থাকো এবং আল্লাহকে ভয় করো, যাতে তোমরা সফল হতে পারো।"
+  },
+  {
+   "surah": {
+    "en": "Ar-Ra‘d",
+    "ar": "الرعد"
+   },
+   "ref": "13:11",
+   "ar": "إِنَّ اللَّهَ لَا يُغَيِّرُ مَا بِقَوْمٍ حَتَّىٰ يُغَيِّرُوا مَا بِأَنفُسِهِمْ",
+   "en": "Allah does not change the condition of a people until they change what is within themselves.",
+   "bn": "আল্লাহ কোনো জাতির অবস্থা পরিবর্তন করেন না, যতক্ষণ না তারা নিজেরা নিজেদের অবস্থা পরিবর্তন করে।"
+  },
+  {
+   "surah": {
+    "en": "Az-Zumar",
+    "ar": "الزمر"
+   },
+   "ref": "39:10",
+   "ar": "إِنَّمَا يُوَفَّى الصَّابِرُونَ أَجْرَهُم بِغَيْرِ حِسَابٍ",
+   "en": "The patient will be given their reward without measure.",
+   "bn": "ধৈর্যশীলদের তাদের প্রতিদান দেওয়া হবে অপরিমিতভাবে।"
+  },
+  {
+   "surah": {
+    "en": "Az-Zumar",
+    "ar": "الزمر"
+   },
+   "ref": "39:9",
+   "ar": "قُلْ هَلْ يَسْتَوِي الَّذِينَ يَعْلَمُونَ وَالَّذِينَ لَا يَعْلَمُونَ",
+   "en": "Say: Are those who know equal to those who do not know?",
+   "bn": "বলো: যারা জানে আর যারা জানে না, তারা কি সমান?"
+  },
+  {
+   "surah": {
+    "en": "Al-Baqarah",
+    "ar": "البقرة"
+   },
+   "ref": "2:269",
+   "ar": "وَمَن يُؤْتَ الْحِكْمَةَ فَقَدْ أُوتِيَ خَيْرًا كَثِيرًا",
+   "en": "Whoever is given wisdom has been given much good.",
+   "bn": "যাকে প্রজ্ঞা দেওয়া হয়েছে, তাকে অনেক কল্যাণ দেওয়া হয়েছে।"
+  },
+  {
+   "surah": {
+    "en": "Ta-Ha",
+    "ar": "طه"
+   },
+   "ref": "20:25–26",
+   "ar": "رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي",
+   "en": "My Lord, open my heart for me and make my task easy for me.",
+   "bn": "হে আমার রব, আমার বক্ষ প্রশস্ত করে দিন এবং আমার কাজ সহজ করে দিন।"
+  },
+  {
+   "surah": {
+    "en": "Al-Kahf",
+    "ar": "الكهف"
+   },
+   "ref": "18:10",
+   "ar": "رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+   "en": "Our Lord, grant us mercy from You and guide us rightly in our affairs.",
+   "bn": "হে আমাদের রব, আপনার পক্ষ থেকে আমাদের রহমত দিন এবং আমাদের কাজ সঠিক পথে পরিচালিত করুন।"
+  },
+  {
+   "surah": {
+    "en": "Al-Baqarah",
+    "ar": "البقرة"
+   },
+   "ref": "2:201",
+   "ar": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+   "en": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the punishment of the Fire.",
+   "bn": "হে আমাদের রব, আমাদের দুনিয়াতে কল্যাণ দিন, আখিরাতেও কল্যাণ দিন এবং আগুনের শাস্তি থেকে রক্ষা করুন।"
+  },
+  {
+   "surah": {
+    "en": "Al-A‘raf",
+    "ar": "الأعراف"
+   },
+   "ref": "7:56",
+   "ar": "إِنَّ رَحْمَتَ اللَّهِ قَرِيبٌ مِّنَ الْمُحْسِنِينَ",
+   "en": "The mercy of Allah is near to those who do good.",
+   "bn": "নিশ্চয়ই আল্লাহর রহমত সৎকর্মশীলদের নিকটবর্তী।"
+  },
+  {
+   "surah": {
+    "en": "Hud",
+    "ar": "هود"
+   },
+   "ref": "11:115",
+   "ar": "وَاصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ",
+   "en": "Be patient, for Allah never lets the reward of those who do good go to waste.",
+   "bn": "ধৈর্য ধরো, নিশ্চয়ই আল্লাহ সৎকর্মশীলদের প্রতিদান নষ্ট করেন না।"
+  },
+  {
+   "surah": {
+    "en": "Ibrahim",
+    "ar": "إبراهيم"
+   },
+   "ref": "14:7",
+   "ar": "لَئِن شَكَرْتُمْ لَأَزِيدَنَّكُمْ",
+   "en": "If you are grateful, I will surely give you more.",
+   "bn": "যদি তোমরা কৃতজ্ঞ হও, আমি অবশ্যই তোমাদের আরও বাড়িয়ে দেব।"
+  },
+  {
+   "surah": {
+    "en": "Al-Baqarah",
+    "ar": "البقرة"
+   },
+   "ref": "2:45",
+   "ar": "وَاسْتَعِينُوا بِالصَّبْرِ وَالصَّلَاةِ",
+   "en": "Seek help through patience and prayer.",
+   "bn": "ধৈর্য ও সালাতের মাধ্যমে সাহায্য চাও।"
+  },
+  {
+   "surah": {
+    "en": "Al ‘Imran",
+    "ar": "آل عمران"
+   },
+   "ref": "3:173",
+   "ar": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+   "en": "Allah is enough for us, and He is the best to rely on.",
+   "bn": "আল্লাহই আমাদের জন্য যথেষ্ট, আর তিনিই উত্তম কর্মবিধায়ক।"
+  },
+  {
+   "surah": {
+    "en": "Ta-Ha",
+    "ar": "طه"
+   },
+   "ref": "20:46",
+   "ar": "لَا تَخَافَا ۖ إِنَّنِي مَعَكُمَا أَسْمَعُ وَأَرَىٰ",
+   "en": "Do not be afraid; I am with you both, hearing and seeing.",
+   "bn": "তোমরা ভয় পেয়ো না; আমি তোমাদের সাথে আছি, আমি শুনি ও দেখি।"
+  },
+  {
+   "surah": {
+    "en": "Qaf",
+    "ar": "ق"
+   },
+   "ref": "50:16",
+   "ar": "وَنَحْنُ أَقْرَبُ إِلَيْهِ مِنْ حَبْلِ الْوَرِيدِ",
+   "en": "We are closer to him than his jugular vein.",
+   "bn": "আমি তার গলার শিরার চেয়েও তার বেশি কাছে আছি।"
+  },
+  {
+   "surah": {
+    "en": "At-Tin",
+    "ar": "التين"
+   },
+   "ref": "95:4",
+   "ar": "لَقَدْ خَلَقْنَا الْإِنسَانَ فِي أَحْسَنِ تَقْوِيمٍ",
+   "en": "We created the human being in the finest form.",
+   "bn": "নিশ্চয়ই আমি মানুষকে সবচেয়ে সুন্দর গঠনে সৃষ্টি করেছি।"
+  },
+  {
+   "surah": {
+    "en": "Al-Ma’idah",
+    "ar": "المائدة"
+   },
+   "ref": "5:32",
+   "ar": "وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا",
+   "en": "Whoever saves a life, it is as if they have saved all of humanity.",
+   "bn": "যে একটি প্রাণ রক্ষা করল, সে যেন সমগ্র মানবজাতিকে রক্ষা করল।"
+  },
+  {
+   "surah": {
+    "en": "Ash-Shu‘ara’",
+    "ar": "الشعراء"
+   },
+   "ref": "26:80",
+   "ar": "وَإِذَا مَرِضْتُ فَهُوَ يَشْفِينِ",
+   "en": "And when I am ill, it is He who heals me.",
+   "bn": "আর যখন আমি অসুস্থ হই, তিনিই আমাকে আরোগ্য দান করেন।"
+  },
+  {
+   "surah": {
+    "en": "Al-Isra’",
+    "ar": "الإسراء"
+   },
+   "ref": "17:82",
+   "ar": "وَنُنَزِّلُ مِنَ الْقُرْآنِ مَا هُوَ شِفَاءٌ وَرَحْمَةٌ لِّلْمُؤْمِنِينَ",
+   "en": "We send down in the Qur’an what is healing and mercy for the believers.",
+   "bn": "আমি কুরআনে এমন কিছু নাযিল করি, যা মুমিনদের জন্য আরোগ্য ও রহমত।"
+  },
+  {
+   "surah": {
+    "en": "Ar-Rahman",
+    "ar": "الرحمن"
+   },
+   "ref": "55:13",
+   "ar": "فَبِأَيِّ آلَاءِ رَبِّكُمَا تُكَذِّبَانِ",
+   "en": "So which of the favours of your Lord would you deny?",
+   "bn": "অতএব তোমরা তোমাদের রবের কোন কোন নিয়ামত অস্বীকার করবে?"
+  },
+  {
+   "surah": {
+    "en": "Adh-Dhariyat",
+    "ar": "الذاريات"
+   },
+   "ref": "51:21",
+   "ar": "وَفِي أَنفُسِكُمْ ۚ أَفَلَا تُبْصِرُونَ",
+   "en": "And within yourselves too; will you not see?",
+   "bn": "আর তোমাদের নিজেদের মধ্যেও (নিদর্শন রয়েছে); তবুও কি তোমরা দেখবে না?"
+  },
+  {
+   "surah": {
+    "en": "Al-Mu’minun",
+    "ar": "المؤمنون"
+   },
+   "ref": "23:14",
+   "ar": "فَتَبَارَكَ اللَّهُ أَحْسَنُ الْخَالِقِينَ",
+   "en": "So blessed is Allah, the best of creators.",
+   "bn": "অতএব সর্বোত্তম স্রষ্টা আল্লাহ কত মহান!"
+  },
+  {
+   "surah": {
+    "en": "Al-Baqarah",
+    "ar": "البقرة"
+   },
+   "ref": "2:214",
+   "ar": "أَلَا إِنَّ نَصْرَ اللَّهِ قَرِيبٌ",
+   "en": "Truly, the help of Allah is near.",
+   "bn": "জেনে রাখো, আল্লাহর সাহায্য নিকটেই।"
+  },
+  {
+   "surah": {
+    "en": "Ash-Sharh",
+    "ar": "الشرح"
+   },
+   "ref": "94:7–8",
+   "ar": "فَإِذَا فَرَغْتَ فَانصَبْ ۝ وَإِلَىٰ رَبِّكَ فَارْغَب",
+   "en": "So when you have finished, keep striving, and turn to your Lord with longing.",
+   "bn": "অতএব যখন অবসর পাও, তখন পরিশ্রম করো এবং তোমার রবের প্রতি মনোনিবেশ করো।"
+  },
+  {
+   "surah": {
+    "en": "At-Tawbah",
+    "ar": "التوبة"
+   },
+   "ref": "9:105",
+   "ar": "وَقُلِ اعْمَلُوا فَسَيَرَى اللَّهُ عَمَلَكُمْ وَرَسُولُهُ وَالْمُؤْمِنُونَ",
+   "en": "And say: Do your work, for Allah will see your work, and so will His Messenger and the believers.",
+   "bn": "আর বলো: তোমরা কাজ করো; আল্লাহ, তাঁর রাসূল ও মুমিনরা তোমাদের কাজ দেখবেন।"
+  },
+  {
+   "surah": {
+    "en": "Al ‘Imran",
+    "ar": "آل عمران"
+   },
+   "ref": "3:8",
+   "ar": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً",
+   "en": "Our Lord, do not let our hearts go astray after You have guided us, and grant us mercy from You.",
+   "bn": "হে আমাদের রব, হিদায়াত দেওয়ার পর আমাদের অন্তরকে বক্র করবেন না এবং আপনার পক্ষ থেকে আমাদের রহমত দান করুন।"
+  },
+  {
+   "surah": {
+    "en": "Al-Qasas",
+    "ar": "القصص"
+   },
+   "ref": "28:24",
+   "ar": "رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+   "en": "My Lord, I am in need of whatever good You send down to me.",
+   "bn": "হে আমার রব, আপনি আমার প্রতি যে কল্যাণই নাযিল করবেন, আমি তার মুখাপেক্ষী।"
+  },
+  {
+   "surah": {
+    "en": "An-Nisa’",
+    "ar": "النساء"
+   },
+   "ref": "4:28",
+   "ar": "يُرِيدُ اللَّهُ أَن يُخَفِّفَ عَنكُمْ ۚ وَخُلِقَ الْإِنسَانُ ضَعِيفًا",
+   "en": "Allah wants to lighten your burden, for people were created weak.",
+   "bn": "আল্লাহ তোমাদের বোঝা হালকা করতে চান, কারণ মানুষকে দুর্বল করে সৃষ্টি করা হয়েছে।"
+  },
+  {
+   "surah": {
+    "en": "Al-Baqarah",
+    "ar": "البقرة"
+   },
+   "ref": "2:185",
+   "ar": "يُرِيدُ اللَّهُ بِكُمُ الْيُسْرَ وَلَا يُرِيدُ بِكُمُ الْعُسْرَ",
+   "en": "Allah wants ease for you; He does not want hardship for you.",
+   "bn": "আল্লাহ তোমাদের জন্য সহজ চান, কঠিন চান না।"
+  },
+  {
+   "surah": {
+    "en": "Al-Kahf",
+    "ar": "الكهف"
+   },
+   "ref": "18:30",
+   "ar": "إِنَّا لَا نُضِيعُ أَجْرَ مَنْ أَحْسَنَ عَمَلًا",
+   "en": "We never let the reward of those who do good work go to waste.",
+   "bn": "যে ভালো কাজ করে, আমি তার প্রতিদান নষ্ট করি না।"
+  },
+  {
+   "surah": {
+    "en": "Az-Zalzalah",
+    "ar": "الزلزلة"
+   },
+   "ref": "99:7",
+   "ar": "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ",
+   "en": "Whoever does an atom’s weight of good will see it.",
+   "bn": "কেউ অণু পরিমাণ ভালো কাজ করলে তা দেখতে পাবে।"
+  },
+  {
+   "surah": {
+    "en": "An-Nahl",
+    "ar": "النحل"
+   },
+   "ref": "16:97",
+   "ar": "مَنْ عَمِلَ صَالِحًا مِّن ذَكَرٍ أَوْ أُنثَىٰ وَهُوَ مُؤْمِنٌ فَلَنُحْيِيَنَّهُ حَيَاةً طَيِّبَةً",
+   "en": "Whoever does good, man or woman, and has faith, We will grant them a good life.",
+   "bn": "পুরুষ হোক বা নারী, যে মুমিন অবস্থায় সৎকাজ করে, আমি তাকে উত্তম জীবন দান করব।"
+  },
+  {
+   "surah": {
+    "en": "Fatir",
+    "ar": "فاطر"
+   },
+   "ref": "35:28",
+   "ar": "إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ",
+   "en": "Of His servants, it is those with knowledge who truly stand in awe of Allah.",
+   "bn": "আল্লাহর বান্দাদের মধ্যে জ্ঞানীরাই তাঁকে প্রকৃত ভয় করে।"
+  }
+ ],
+ "by": {
+  "Francis Bacon": {
+   "en": "Francis Bacon",
+   "ar": "فرانسيس بيكون",
+   "bn": "ফ্রান্সিস বেকন"
+  },
+  "Samuel Johnson": {
+   "en": "Samuel Johnson",
+   "ar": "صموئيل جونسون",
+   "bn": "স্যামুয়েল জনসন"
+  },
+  "Ralph Waldo Emerson": {
+   "en": "Ralph Waldo Emerson",
+   "ar": "رالف والدو إمرسون",
+   "bn": "র‍্যালফ ওয়াল্ডো এমারসন"
+  },
+  "Henry David Thoreau": {
+   "en": "Henry David Thoreau",
+   "ar": "هنري ديفيد ثورو",
+   "bn": "হেনরি ডেভিড থোরো"
+  },
+  "Louisa May Alcott": {
+   "en": "Louisa May Alcott",
+   "ar": "لويزا ماي ألكوت",
+   "bn": "লুইজা মে অ্যালকট"
+  },
+  "Michael Faraday": {
+   "en": "Michael Faraday",
+   "ar": "مايكل فاراداي",
+   "bn": "মাইকেল ফ্যারাডে"
+  },
+  "Charles Darwin": {
+   "en": "Charles Darwin",
+   "ar": "تشارلز داروين",
+   "bn": "চার্লস ডারউইন"
+  },
+  "Thomas Carlyle": {
+   "en": "Thomas Carlyle",
+   "ar": "توماس كارلايل",
+   "bn": "টমাস কার্লাইল"
+  },
+  "John Ruskin": {
+   "en": "John Ruskin",
+   "ar": "جون راسكن",
+   "bn": "জন রাস্কিন"
+  },
+  "Henry Wadsworth Longfellow": {
+   "en": "Henry Wadsworth Longfellow",
+   "ar": "هنري وادزورث لونغفيلو",
+   "bn": "হেনরি ওয়াডসওয়ার্থ লংফেলো"
+  },
+  "Alexander Pope": {
+   "en": "Alexander Pope",
+   "ar": "ألكسندر بوب",
+   "bn": "আলেকজান্ডার পোপ"
+  },
+  "Samuel Smiles": {
+   "en": "Samuel Smiles",
+   "ar": "صموئيل سمايلز",
+   "bn": "স্যামুয়েল স্মাইলস"
+  },
+  "Booker T. Washington": {
+   "en": "Booker T. Washington",
+   "ar": "بوكر ت. واشنطن",
+   "bn": "বুকার টি. ওয়াশিংটন"
+  },
+  "Robert Louis Stevenson": {
+   "en": "Robert Louis Stevenson",
+   "ar": "روبرت لويس ستيفنسون",
+   "bn": "রবার্ট লুই স্টিভেনসন"
+  },
+  "Florence Nightingale": {
+   "en": "Florence Nightingale",
+   "ar": "فلورنس نايتنغيل",
+   "bn": "ফ্লোরেন্স নাইটিঙ্গেল"
+  },
+  "William James": {
+   "en": "William James",
+   "ar": "ويليام جيمس",
+   "bn": "উইলিয়াম জেমস"
+  },
+  "Rabindranath Tagore": {
+   "en": "Rabindranath Tagore",
+   "ar": "رابندرانات طاغور",
+   "bn": "রবীন্দ্রনাথ ঠাকুর"
+  },
+  "Kahlil Gibran": {
+   "en": "Kahlil Gibran",
+   "ar": "جبران خليل جبران",
+   "bn": "কাহলিল জিবরান"
+  },
+  "Thomas Henry Huxley": {
+   "en": "Thomas Henry Huxley",
+   "ar": "توماس هنري هكسلي",
+   "bn": "টমাস হেনরি হাক্সলি"
+  },
+  "Oliver Wendell Holmes Sr.": {
+   "en": "Oliver Wendell Holmes Sr.",
+   "ar": "أوليفر وندل هولمز الأب",
+   "bn": "অলিভার ওয়েন্ডেল হোমস সিনিয়র"
+  },
+  "George Eliot": {
+   "en": "George Eliot",
+   "ar": "جورج إليوت",
+   "bn": "জর্জ এলিয়ট"
+  },
+  "John Locke": {
+   "en": "John Locke",
+   "ar": "جون لوك",
+   "bn": "জন লক"
+  },
+  "Benjamin Franklin": {
+   "en": "Benjamin Franklin",
+   "ar": "بنجامين فرانكلين",
+   "bn": "বেঞ্জামিন ফ্র্যাঙ্কলিন"
+  },
+  "Confucius": {
+   "en": "Confucius",
+   "ar": "كونفوشيوس",
+   "bn": "কনফুসিয়াস"
+  },
+  "Leonardo da Vinci": {
+   "en": "Leonardo da Vinci",
+   "ar": "ليوناردو دا فينشي",
+   "bn": "লিওনার্দো দা ভিঞ্চি"
+  },
+  "English proverb": {
+   "en": "English proverb",
+   "ar": "مثل إنجليزي",
+   "bn": "ইংরেজি প্রবাদ"
+  },
+  "Arabic proverb": {
+   "en": "Arabic proverb",
+   "ar": "مثل عربي",
+   "bn": "আরবি প্রবাদ"
+  },
+  "Egyptian proverb": {
+   "en": "Egyptian proverb",
+   "ar": "مثل مصري",
+   "bn": "মিসরীয় প্রবাদ"
+  },
+  "Muhammad ibn Idris al-Shafiʿi": {
+   "en": "Imam al-Shafi'i",
+   "ar": "الإمام الشافعي",
+   "bn": "ইমাম শাফেয়ি"
+  },
+  "Abu al-Tayyib al-Mutanabbi": {
+   "en": "Al-Mutanabbi",
+   "ar": "أبو الطيب المتنبي",
+   "bn": "আল-মুতানাব্বি"
+  },
+  "al-Tughraʿi": {
+   "en": "Al-Tughra'i",
+   "ar": "الطغرائي",
+   "bn": "আত-তুগরাই"
+  },
+  "Abu al-Qasim al-Shabbi": {
+   "en": "Abu al-Qasim al-Shabbi",
+   "ar": "أبو القاسم الشابي",
+   "bn": "আবুল কাসিম আশ-শাব্বি"
+  },
+  "Ahmad Shawqi": {
+   "en": "Ahmad Shawqi",
+   "ar": "أحمد شوقي",
+   "bn": "আহমদ শাওকি"
+  },
+  "Ishwar Chandra Vidyasagar": {
+   "en": "Ishwar Chandra Vidyasagar",
+   "ar": "إيشوار شاندرا فيدياساغار",
+   "bn": "ঈশ্বরচন্দ্র বিদ্যাসাগর"
+  },
+  "Bengali proverb": {
+   "en": "Bengali proverb",
+   "ar": "مثل بنغالي",
+   "bn": "বাংলা প্রবাদ"
+  }
+ },
+ "quotes": [
+  {
+   "id": "confucius-pleasant-to-learn",
+   "lang": "en",
+   "by": "Confucius",
+   "text": "Is it not pleasant to learn with a constant perseverance and application?",
+   "ar": "أليس من الممتع أن تتعلّم بمثابرة ومواظبة دائمتين؟",
+   "bn": "অবিরাম অধ্যবসায় আর মনোযোগ দিয়ে শেখা কি আনন্দের নয়?",
+   "en": "Is it not pleasant to learn with a constant perseverance and application?",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "early-bird",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "It is the early bird that gets the worm.",
+   "ar": "الطائر المبكّر هو الذي يظفر بالدودة.",
+   "bn": "যে পাখি ভোরে ওঠে, সে-ই পোকা পায়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-mountain-mist",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "কুয়াশা যদি বা ফেলে পরাভবে ঘিরি\nতবু নিজ মহিমায় অবিচল গিরি॥",
+   "en": "The mountain remains unmoved\nat its seeming defeat by the mist.",
+   "ar": "حتى لو أحاط به الضباب كأنه هزيمة، يبقى الجبل ثابتًا في عظمته.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-greed-for-fruit",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "আকাশে মন কেন তাকায় ফলের আশা পুষি?\nকুসুম যদি ফোটে শাখায় তা নিয়ে থাক্‌ খুসি!",
+   "en": "The greed for fruit misses the flower.",
+   "ar": "لماذا يتطلع القلب إلى السماء طامعًا في الثمر؟ إن تفتّحت الزهرة على الغصن فليكن بها سعيدًا.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-shafii-own-nail",
+   "lang": "ar",
+   "by": "Muhammad ibn Idris al-Shafiʿi",
+   "text": "ما حك جلدك مثل ظفرك\nفتول أنت جميع أمرك",
+   "en": "Nothing scratches your skin like your own nail, so take charge of all your affairs yourself.",
+   "bn": "নিজের নখের মতো আর কিছু তোমার পিঠ চুলকায় না; তাই নিজের কাজের দায়িত্ব নিজেই নাও।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-spread-work-over-days",
+   "lang": "ar",
+   "by": "Egyptian proverb",
+   "text": "إِنْ كُتُرْ شُغْلَكْ فَرَّقُهْ عَلَى الْأَيَّامْ",
+   "en": "If your work piles up, spread it over the days.",
+   "bn": "কাজ বেশি হলে দিনগুলোর মধ্যে ভাগ করে নাও।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ruskin-endurance",
+   "lang": "en",
+   "by": "John Ruskin",
+   "text": "Endurance is nobler than strength, and patience than beauty.",
+   "ar": "الصبر على المشقة أنبل من القوة، والأناة أنبل من الجمال.",
+   "bn": "সহনশীলতা শক্তির চেয়ে মহৎ, আর ধৈর্য সৌন্দর্যের চেয়ে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "gibran-least-with-dreams",
+   "lang": "en",
+   "by": "Kahlil Gibran",
+   "text": "I would be the least among men with dreams and the desire to fulfill them, rather than the greatest with no dreams and no desires.",
+   "ar": "لأن أكون أصغر الناس ولي أحلام ورغبة في تحقيقها، أحبّ إليّ من أن أكون أعظمهم بلا أحلام ولا رغبات.",
+   "bn": "স্বপ্নহীন, আকাঙ্ক্ষাহীন সবচেয়ে বড় মানুষ হওয়ার চেয়ে স্বপ্ন আর তা পূরণের ইচ্ছা নিয়ে সবচেয়ে ছোট মানুষ হওয়াই আমার কাছে ভালো।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "bn-proverb-nothing-without-courage",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "বিনা সাহসে কিছুই লভ্য হয় না।",
+   "en": "Without courage nothing is gained.",
+   "ar": "بلا شجاعة لا يُنال شيء.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "eliot-high-achievements",
+   "lang": "en",
+   "by": "George Eliot",
+   "text": "High achievements demand some other unusual qualification besides an unusual desire for high prizes.",
+   "ar": "الإنجازات العالية تتطلب مؤهلًا آخر غير عادي، إلى جانب الرغبة غير العادية في الجوائز الكبيرة.",
+   "bn": "বড় অর্জনের জন্য বড় পুরস্কারের অস্বাভাবিক আকাঙ্ক্ষার পাশাপাশি আরও কোনো অসাধারণ যোগ্যতা লাগে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-light-colours",
+   "lang": "en",
+   "by": "Rabindranath Tagore",
+   "text": "Light finds her treasure of colours / through the antagonism of clouds.",
+   "ar": "يجد الضوء كنزه من الألوان عبر معاندة الغيوم له.",
+   "bn": "মেঘের বিরোধিতার মধ্য দিয়েই আলো খুঁজে পায় তার রঙের ভান্ডার।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-dewdrop-sun",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "শিশির রবিরে শুধু জানে\nবিন্দুরূপে আপন বুকের মাঝখানে।",
+   "en": "The dewdrop knows the sun only within its own tiny orb.",
+   "ar": "قطرة الندى لا تعرف الشمس إلا نقطةً صغيرة في قلبها.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "tomorrow-another-day",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Tomorrow is another day.",
+   "ar": "غدًا يومٌ آخر.",
+   "bn": "আগামীকাল আরেকটি দিন।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "longfellow-change-of-studies",
+   "lang": "en",
+   "by": "Henry Wadsworth Longfellow",
+   "text": "As turning the logs will make a dull fire burn, so change of studies a dull brain.",
+   "ar": "كما أن تقليب الحطب يُشعل النار الخامدة، كذلك تغيير المواد الدراسية يُنعش الذهن الفاتر.",
+   "bn": "কাঠ উল্টে দিলে যেমন নিভু নিভু আগুন জ্বলে ওঠে, তেমনি পড়ার বিষয় বদলালে ক্লান্ত মন চাঙ্গা হয়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "stitch-in-time",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "A stitch in time saves nine.",
+   "ar": "غرزةٌ في وقتها توفّر تسعًا.",
+   "bn": "সময়মতো একটি ফোঁড় পরে নয়টি ফোঁড় বাঁচায়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-nights-darkness",
+   "lang": "en",
+   "by": "Rabindranath Tagore",
+   "text": "Night's darkness is a bag that bursts with the gold of the dawn.",
+   "ar": "ظلام الليل كيسٌ ينفجر بذهب الفجر.",
+   "bn": "রাতের অন্ধকার এক থলি, যা ভোরের সোনায় ফেটে পড়ে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "longfellow-up-and-doing",
+   "lang": "en",
+   "by": "Henry Wadsworth Longfellow",
+   "text": "Let us, then, be up and doing, / With a heart for any fate; / Still achieving, still pursuing, / Learn to labor and to wait.",
+   "ar": "فلننهض إذن ولنعمل، بقلبٍ مستعدّ لكل ما يأتي؛ نُنجز ونسعى دائمًا، ونتعلّم أن نكدح وأن ننتظر.",
+   "bn": "তবে চলো, উঠে কাজে লাগি, যেকোনো পরিণতির জন্য প্রস্তুত মন নিয়ে; অর্জন করতে করতে, এগিয়ে চলতে চলতে, শিখি পরিশ্রম করতে আর অপেক্ষা করতে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-knowledge-always-valued",
+   "lang": "ar",
+   "by": "Egyptian proverb",
+   "text": "اِلْعِلْمِ فِي كُلّْ زَمَنْ لُهْ قِيمَة وْتَمَنْ",
+   "en": "In every age knowledge has its value and its price.",
+   "bn": "সব যুগেই জ্ঞানের মূল্য ও মর্যাদা আছে।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-good-start-good-end",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "ما الأَوَّلُ حَسُنَ حَسُنَ الآخِرُ",
+   "en": "When the beginning is good, the end is good.",
+   "bn": "শুরু ভালো হলে শেষও ভালো হয়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "bn-proverb-build-bund-in-time",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "দিন থাকিতে বাঁধে আল, তবে খায় নানা শাল।",
+   "en": "Whoever builds the field's embankment while there is still daylight will eat many kinds of rice.",
+   "ar": "من يبني حاجز حقله ما دام في النهار متسع، يأكل من أنواع الأرز الكثيرة.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "tagore-kanika-clay-lamp",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "‘কে লইবে মোর কার্য’ কহে সন্ধ্যারবি।\nশুনিয়া জগৎ রহে নিরুত্তর ছবি।\nমাটির প্রদীপ ছিল, সে কহিল, ‘স্বামী,\nআমার যেটুকু সাধ্য করিব তা আমি।’",
+   "en": "\"Who is there to take up my duties?\" asked the setting sun.\n\"I shall do what I can, my Master,\" said the earthen lamp.",
+   "ar": "قالت شمس المغيب: «من يتولى عملي؟» فبقي العالم صامتًا كصورة. وكان هناك مصباح من طين فقال: «يا سيدي، سأفعل ما في وسعي».",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "eliot-unfed-hope",
+   "lang": "en",
+   "by": "George Eliot",
+   "text": "But what we call our despair is often only the painful eagerness of unfed hope.",
+   "ar": "وما نسمّيه يأسنا كثيرًا ما يكون مجرد لهفةٍ مؤلمة لأملٍ لم يجد غذاءه.",
+   "bn": "আমরা যাকে হতাশা বলি, তা প্রায়ই কেবল অপূর্ণ আশার বেদনাময় ব্যাকুলতা।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "eliot-purpose",
+   "lang": "en",
+   "by": "George Eliot",
+   "text": "The only failure a man ought to fear is failure in cleaving to the purpose he sees to be best.",
+   "ar": "الفشل الوحيد الذي ينبغي أن يخشاه المرء هو أن يفشل في التمسّك بالغاية التي يراها الأفضل.",
+   "bn": "মানুষের একমাত্র যে ব্যর্থতাকে ভয় করা উচিত, তা হলো নিজের চোখে সেরা লক্ষ্যটি আঁকড়ে ধরে রাখতে না পারা।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "vidyasagar-never-careless",
+   "lang": "bn",
+   "by": "Ishwar Chandra Vidyasagar",
+   "text": "সে মন দিয়া লেখা পড়া করে, কখনও অবহেলা করে না।",
+   "en": "He studies with his whole mind and is never careless about it.",
+   "ar": "يدرس بكل انتباهه، ولا يتهاون أبدًا.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-shafii-knowledge-ennobles",
+   "lang": "ar",
+   "by": "Muhammad ibn Idris al-Shafiʿi",
+   "text": "رأيت العلم صاحبه كريم\nولو ولدته آباء لئام",
+   "en": "I have seen that knowledge makes its owner noble, whatever family he was born to.",
+   "bn": "দেখেছি, জ্ঞান তার অধিকারীকে সম্মানিত করে, সে যে পরিবারেই জন্মাক।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "bn-proverb-ten-together",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "দশে মিলি করি কাজ।\nহারি জিনি নাহি লাজ॥",
+   "en": "When ten of us work together, there is no shame in losing or winning.",
+   "ar": "حين نعمل عشرةً معًا، فلا عار في الخسارة ولا في الفوز.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "smiles-school-of-labour",
+   "lang": "en",
+   "by": "Samuel Smiles",
+   "text": "In the school of labour is taught the best practical wisdom; nor is a life of manual employment, as we shall hereafter find, incompatible with high mental culture.",
+   "ar": "في مدرسة العمل تُتعلَّم أفضل الحكمة العملية؛ وحياة العمل اليدوي لا تتعارض مع الثقافة الذهنية الرفيعة.",
+   "bn": "পরিশ্রমের পাঠশালায় শেখানো হয় সবচেয়ে ভালো ব্যবহারিক প্রজ্ঞা; আর হাতের কাজের জীবন উঁচু মানসিক চর্চার বিরোধী নয়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "will-and-way",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Where there is a will, there is a way.",
+   "ar": "حيث توجد الإرادة يوجد الطريق.",
+   "bn": "ইচ্ছা থাকলে উপায় হয়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-shafii-sweetness-in-toil",
+   "lang": "ar",
+   "by": "Muhammad ibn Idris al-Shafiʿi",
+   "text": "سافر تجد عوضاً عمَّن تفارقهُ\nوَانْصِبْ فَإنَّ لَذِيذَ الْعَيْشِ فِي النَّصَبِ",
+   "en": "Travel, and you will find others in place of those you leave; and work hard, for the sweetness of life is in effort.",
+   "bn": "ভ্রমণ করো, যাদের ছেড়ে যাবে তাদের বদলে নতুন মানুষ পাবে; আর পরিশ্রম করো, কারণ জীবনের মাধুর্য পরিশ্রমেই।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-kanika-night-shows-stars",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "কহিলেন বসুন্ধরা, ‘দিনের আলোকে\nআমি ছাড়া আর কিছু পড়িত না চোখে।\nরাত্রে আমি লুপ্ত যবে, শূন্যে দিল দেখা\nঅনন্ত এ জগতের জ্যোতির্ময়ী লেখা।’",
+   "en": "The Earth said: \"In the light of day nothing but me caught the eye. At night, when I vanished, the shining script of this endless universe appeared in the sky.\"",
+   "ar": "قالت الأرض: «في ضوء النهار لم يكن يُرى شيء سواي. وفي الليل، حين غبتُ، ظهرت في الفضاء الكتابة المضيئة لهذا الكون اللانهائي».",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "tagore-kanika-silk-cotton-blooms",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "‘তোরে সবে নিন্দা করে গুণহীন ফুল।’\nশুনিয়া নীরবে হাসি কহিল শিমুল,\n‘যতক্ষণ নিন্দা করে আমি চুপে চুপে\nফুটে উঠি আপনার পরিপূর্ণ রূপে।’",
+   "en": "\"Everyone criticises you, flower without merit.\" The silk-cotton smiled silently and said: \"While they criticise, I quietly bloom into my full form.\"",
+   "ar": "«الجميع ينتقدونك أيتها الزهرة بلا فضيلة». فابتسمت شجرة القطن الحريري بصمت وقالت: «ما داموا ينتقدون، فأنا أتفتح بهدوء في كامل صورتي».",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-prov-patience-key-relief",
+   "lang": "ar",
+   "by": "Egyptian proverb",
+   "text": "اِلصَّبْرْ مُفْتَاحِ الْفَرَجْ",
+   "en": "Patience is the key to relief.",
+   "bn": "ধৈর্যই মুক্তির চাবি।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-who-toils-rests",
+   "lang": "ar",
+   "by": "Egyptian proverb",
+   "text": "مِنْ تِعِبِ ارْتَاحْ",
+   "en": "Whoever toils will rest.",
+   "bn": "যে পরিশ্রম করে, সে-ই পরে বিশ্রাম পায়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-haste-brings-delay",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "رُبَّ عَجَلَةٍ تَهَبُ رَيْثاً",
+   "en": "Haste often ends in delay.",
+   "bn": "তাড়াহুড়া অনেক সময় দেরিই ডেকে আনে।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-shafii-be-patient-till-tomorrow",
+   "lang": "ar",
+   "by": "Muhammad ibn Idris al-Shafiʿi",
+   "text": "وإن ضاق رزق اليوم فاصبر إلى غد\nعسى نكبات الدهر عنك تزول",
+   "en": "If today is hard, be patient until tomorrow; perhaps the troubles of time will leave you.",
+   "bn": "আজ যদি কঠিন হয়, আগামীকাল পর্যন্ত ধৈর্য ধরো; হয়তো দুঃসময় তোমাকে ছেড়ে যাবে।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "constant-dropping",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Constant dropping wears away the stone.",
+   "ar": "التقطير المستمر يُبلي الحجر.",
+   "bn": "অবিরাম ফোঁটা পাথরও ক্ষয় করে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-kanika-rest-part-of-work",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "বিরাম কাজেরই অঙ্গ এক সাথে গাঁথা,\nনয়নের অংশ যেন নয়নের পাতা।",
+   "en": "Rest belongs to the work as the eyelids to the eyes.",
+   "ar": "الراحة جزء من العمل منسوجة معه، كما أن الجفن جزء من العين.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "smiles-wisdom-from-failure",
+   "lang": "en",
+   "by": "Samuel Smiles",
+   "text": "We learn wisdom from failure much more than from success. We often discover what will do, by finding out what will not do; and probably he who never made a mistake never made a discovery.",
+   "ar": "نتعلّم الحكمة من الفشل أكثر بكثير مما نتعلّمها من النجاح. وكثيرًا ما نكتشف ما ينجح حين نعرف ما لا ينجح؛ ولعل من لم يخطئ قط لم يكتشف شيئًا قط.",
+   "bn": "সাফল্যের চেয়ে ব্যর্থতা থেকে আমরা অনেক বেশি প্রজ্ঞা শিখি। কী কাজ করে না তা জেনে প্রায়ই আমরা আবিষ্কার করি কী কাজ করবে; যে কখনও ভুল করেনি, সে সম্ভবত কখনও কিছু আবিষ্কারও করেনি।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "faraday-candle",
+   "lang": "en",
+   "by": "Michael Faraday",
+   "text": "There is no better, there is no more open door by which you can enter into the study of natural philosophy, than by considering the physical phenomena of a candle.",
+   "ar": "ليس هناك بابٌ أفضل، ولا بابٌ أوسع لدخول دراسة العلوم الطبيعية، من تأمّل الظواهر الفيزيائية لشمعة.",
+   "bn": "প্রকৃতিবিজ্ঞানের পড়াশোনায় ঢোকার জন্য একটি মোমবাতির ভৌত ঘটনাগুলো খেয়াল করার চেয়ে ভালো, এর চেয়ে খোলা দরজা আর নেই।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "james-nervous-system",
+   "lang": "en",
+   "by": "William James",
+   "text": "The great thing, then, in all education, is to make our nervous system our ally instead of our enemy.",
+   "ar": "الأمر الأهم إذن في كل تعليم أن نجعل جهازنا العصبي حليفًا لنا لا عدوًا.",
+   "bn": "তাহলে সব শিক্ষার মূল কথা হলো আমাদের স্নায়ুতন্ত্রকে শত্রু নয়, মিত্র বানানো।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-little-yields-much",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "اليَسِيرُ يَجْنِي الْكَثِيرَ",
+   "en": "The little yields the much.",
+   "bn": "অল্প থেকেই অনেক হয়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "carlyle-loving-heart",
+   "lang": "en",
+   "by": "Thomas Carlyle",
+   "text": "A loving heart is the beginning of all knowledge.",
+   "ar": "القلب المُحبّ بداية كل معرفة.",
+   "bn": "স্নেহময় হৃদয়ই সব জ্ঞানের সূচনা।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "bn-proverb-unaccustomed-mark",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "অনভ্যাসের ফোঁটা কপাল চড়্‌ চড়্‌ করে।",
+   "en": "A mark worn without habit makes the forehead itch.",
+   "ar": "العلامة التي لم يعتد عليها الجبين تجعله يحكّه.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "bn-proverb-deeds-matter",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "জন্ম হউক যথা তথা, কর্ম্ম হউক্‌ ভাল।",
+   "en": "Let birth be wherever it may; let the deeds be good.",
+   "ar": "ليكن المولد حيثما كان؛ المهم أن يكون العمل حسنًا.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-shafii-more-knowledge-more-ignorance",
+   "lang": "ar",
+   "by": "Muhammad ibn Idris al-Shafiʿi",
+   "text": "وإذا ما ازددت علما\nزادني علما بجهلي",
+   "en": "Whenever I grow in knowledge, it shows me more of what I do not know.",
+   "bn": "যত বেশি জ্ঞান অর্জন করি, ততই বুঝি আমি কত কিছু জানি না।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-mutanabbi-falling-short",
+   "lang": "ar",
+   "by": "Abu al-Tayyib al-Mutanabbi",
+   "text": "وَلم أرَ في عُيُوبِ النّاسِ شَيْئاً\nكَنَقصِ القادِرِينَ على التّمَامِ",
+   "en": "Of all people’s faults I have seen none like the failing of those able to finish who fall short.",
+   "bn": "মানুষের দোষের মধ্যে এর চেয়ে বড় কিছু দেখিনি: যারা শেষ করতে পারে, তারাই অসম্পূর্ণ রেখে দেয়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-string-before-pluck",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "لاَ تَعْجَلْ بالإنْبَاضِ قَبْلَ التَّوتِيرِ",
+   "en": "Do not rush to pluck the bow before it is strung.",
+   "bn": "ধনুকে ছিলা পরানোর আগেই টান দিতে তাড়াহুড়া কোরো না।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "confucius-old-knowledge",
+   "lang": "en",
+   "by": "Confucius",
+   "text": "If a man keeps cherishing his old knowledge, so as continually to be acquiring new, he may be a teacher of others.",
+   "ar": "من يحافظ على معرفته القديمة ويكتسب الجديد باستمرار، يصلح أن يكون معلّمًا لغيره.",
+   "bn": "যে পুরোনো জ্ঞান যত্নে ধরে রেখে অবিরত নতুন জ্ঞান অর্জন করে, সে অন্যদের শিক্ষক হতে পারে।",
+   "en": "If a man keeps cherishing his old knowledge, so as continually to be acquiring new, he may be a teacher of others.",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "well-begun-half-done",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Well begun is half done.",
+   "ar": "ما بدأ جيدًا فقد أُنجز نصفه.",
+   "bn": "ভালোভাবে শুরু করা মানে অর্ধেক কাজ শেষ।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-kanika-fake-diamond",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "‘কত বড়ো আমি’ কহে নকল হীরাটি।\n‘তাই তো সন্দেহ করি নহ ঠিক খাঁটি।’",
+   "en": "\"How big I am!\" said the fake diamond. \"That is exactly why I doubt you are genuine.\"",
+   "ar": "قال الألماس المزيف: «كم أنا كبير!» «ولهذا بالذات أشك في أنك أصيل».",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-mutanabbi-best-companion-book",
+   "lang": "ar",
+   "by": "Abu al-Tayyib al-Mutanabbi",
+   "text": "أعَزُّ مَكانٍ في الدُّنَى سَرْجُ سابحٍ\nوَخَيرُ جَليسٍ في الزّمانِ كِتابُ",
+   "en": "The finest seat in the world is the saddle of a swift horse, and the best companion in any age is a book.",
+   "bn": "দুনিয়ার সবচেয়ে সম্মানের আসন দ্রুতগামী ঘোড়ার পিঠ, আর সব যুগের সেরা সঙ্গী বই।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-roots",
+   "lang": "en",
+   "by": "Rabindranath Tagore",
+   "text": "The roots below the earth claim no rewards for making the branches fruitful.",
+   "ar": "الجذور تحت التراب لا تطلب جزاءً على جعل الأغصان مثمرة.",
+   "bn": "মাটির নিচের শিকড় ডালপালাকে ফলবান করার জন্য কোনো পুরস্কার দাবি করে না।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-mutanabbi-fault-in-understanding",
+   "lang": "ar",
+   "by": "Abu al-Tayyib al-Mutanabbi",
+   "text": "وكمْ من عائِبٍ قوْلاً صَحيحاً\nوآفَتُهُ مِنَ الفَهْمِ السّقيمِ",
+   "en": "How many find fault with a sound saying, when the fault lies in their own poor understanding.",
+   "bn": "কত মানুষ সঠিক কথার দোষ ধরে, অথচ দোষটা তাদের নিজেদের দুর্বল বোঝায়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-bubble-sea",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "বুদ্বুদ সে তো বদ্ধ আপন ঘেরে,\nশূন্যে মিলায়, জানে না সমুদ্রেরে॥",
+   "en": "In the swelling pride of itself\nthe bubble doubts the truth of the sea\nand laughs and bursts into emptiness.",
+   "ar": "الفقاعة محبوسة داخل دائرتها، تتلاشى في الفراغ ولا تعرف البحر.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "bn-proverb-slow-water-stone",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "ধীরপানী, পাথর বিঁধে",
+   "en": "Slow water pierces stone.",
+   "ar": "الماء الهادئ يثقب الحجر.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "bacon-knowledge-wonder",
+   "lang": "en",
+   "by": "Francis Bacon",
+   "text": "For all knowledge and wonder (which is the seed of knowledge) is an impression of pleasure in itself.",
+   "ar": "فكل معرفة وكل دهشة (والدهشة بذرة المعرفة) هي في ذاتها أثرٌ من آثار المتعة.",
+   "bn": "কারণ সব জ্ঞান আর বিস্ময় (বিস্ময়ই জ্ঞানের বীজ) নিজেই এক ধরনের আনন্দের ছাপ।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "washington-hard-work",
+   "lang": "en",
+   "by": "Booker T. Washington",
+   "text": "Nothing ever comes to me, that is worth having, except as the result of hard work.",
+   "ar": "لا يأتيني شيءٌ يستحق الاقتناء إلا ثمرةً للعمل الشاق.",
+   "bn": "পাওয়ার মতো কোনো কিছুই আমার কাছে আসে না, কঠোর পরিশ্রমের ফল হিসেবে ছাড়া।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "confucius-this-is-knowledge",
+   "lang": "en",
+   "by": "Confucius",
+   "text": "When you know a thing, to hold that you know it; and when you do not know a thing, to allow that you do not know it;-- this is knowledge.",
+   "ar": "أن تقول إنك تعرف الشيء إذا كنت تعرفه، وأن تقرّ بأنك لا تعرفه إذا كنت لا تعرفه، هذه هي المعرفة.",
+   "bn": "কোনো কিছু জানলে স্বীকার করা যে জানো, আর না জানলে মেনে নেওয়া যে জানো না, এটাই জ্ঞান।",
+   "en": "When you know a thing, to hold that you know it; and when you do not know a thing, to allow that you do not know it;-- this is knowledge.",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "confidence-companion",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Confidence is the companion of success.",
+   "ar": "الثقة رفيقة النجاح.",
+   "bn": "আত্মবিশ্বাস সাফল্যের সঙ্গী।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "smiles-diligent-hand",
+   "lang": "en",
+   "by": "Samuel Smiles",
+   "text": "It is the diligent hand and head alone that maketh rich—in self-culture, growth in wisdom, and in business.",
+   "ar": "وحدها اليد المجتهدة والعقل المجتهد يُغنيان، في تهذيب النفس، وفي النمو في الحكمة، وفي العمل.",
+   "bn": "কেবল পরিশ্রমী হাত আর মাথাই মানুষকে সমৃদ্ধ করে: আত্মগঠনে, প্রজ্ঞার বৃদ্ধিতে, আর কাজকর্মে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "james-genius-unhabitual",
+   "lang": "en",
+   "by": "William James",
+   "text": "Genius, in truth, means little more than the faculty of perceiving in an unhabitual way.",
+   "ar": "العبقرية في الحقيقة لا تعني أكثر من القدرة على الإدراك بطريقة غير مألوفة.",
+   "bn": "প্রতিভা আসলে অপ্রচলিত উপায়ে দেখার ক্ষমতার চেয়ে খুব বেশি কিছু নয়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "franklin-well-done",
+   "lang": "en",
+   "by": "Benjamin Franklin",
+   "text": "Well done is better than well said.",
+   "ar": "حسنُ الفعل خيرٌ من حسن القول.",
+   "bn": "ভালো বলার চেয়ে ভালো করা উত্তম।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-losses-teach-skill",
+   "lang": "ar",
+   "by": "Egyptian proverb",
+   "text": "إِلخُسَارَةْ تْعَلِّمِ الشَّطَارَةْ",
+   "en": "Losses teach skill.",
+   "bn": "ক্ষতিই দক্ষতা শেখায়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-kanika-flower-and-fruit",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "ফুল কহে ফুকারিয়া, ‘ফল, ওরে ফল,\nকত দূরে রয়েছিস্ বল্‌ মোরে বল্‌।’\nফল কহে ‘মহাশয়, কেন হাঁকাহাঁকি,\nতোমারি অন্তরে আমি নিরন্তর থাকি৷’",
+   "en": "\"How far are you from me, O Fruit?\"\n\"I am hidden in your heart, O Flower.\"",
+   "ar": "نادت الزهرة: «أيتها الثمرة، كم أنتِ بعيدة؟ أخبريني». قالت الثمرة: «لماذا تصيح يا سيدي؟ أنا أسكن في قلبك دائمًا».",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "bn-proverb-walk-knowing",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "পথ চল্‌বে জেনে, কড়ি নিবে গুণে।",
+   "en": "Walk the road knowing it; take your cowries after counting them.",
+   "ar": "امشِ في الطريق وأنت تعرفه، وخذ نقودك بعد أن تعدّها.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-tughrai-room-of-hope",
+   "lang": "ar",
+   "by": "al-Tughraʿi",
+   "text": "أعلِّلُ النفس بالآمالِ أرقُبُها\nما أضيقَ العيشَ لولا فسحةُ الأمَلِ",
+   "en": "I keep my spirit going with hopes I watch for; how narrow life would be without the wide room of hope.",
+   "bn": "আশার দিকে চেয়ে মনকে সান্ত্বনা দিই; আশার প্রশস্ততা না থাকলে জীবন কত সংকীর্ণ হতো।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "no-time-like-present",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "There is no time like the present.",
+   "ar": "لا وقت أفضل من الآن.",
+   "bn": "এখনকার মতো উপযুক্ত সময় আর নেই।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "leonardo-obstacles",
+   "lang": "en",
+   "by": "Leonardo da Vinci",
+   "text": "Obstacles cannot crush me / Every obstacle yields to stern resolve",
+   "ar": "العقبات لا تستطيع أن تسحقني؛ فكل عقبة تلين أمام العزم الصارم.",
+   "bn": "বাধা আমাকে পিষে ফেলতে পারে না; দৃঢ় সংকল্পের কাছে প্রতিটি বাধা হার মানে।",
+   "en": "Obstacles cannot crush me / Every obstacle yields to stern resolve",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "bn-proverb-excess",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "অতির কিছুই ভাল নয়।",
+   "en": "Too much of anything is not good.",
+   "ar": "الإفراط في أي شيء ليس حسنًا.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-great-tree",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "মহাতরু বহে\nবহুবরষের ভার।\nযেন সে বিরাট\nএকমুহূর্ত্ত তার॥",
+   "en": "The tree bears its thousand years\nas one large majestic moment.",
+   "ar": "الشجرة العظيمة تحمل عبء سنين كثيرة، كأنها لحظة واحدة مهيبة.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "gibran-forerunner",
+   "lang": "en",
+   "by": "Kahlil Gibran",
+   "text": "You are your own forerunner, and the towers you have builded are but the foundation of your giant-self.",
+   "ar": "أنت سابق نفسك، وما الأبراج التي بنيتَها إلا أساسٌ لذاتك العملاقة.",
+   "bn": "তুমি নিজেই নিজের অগ্রদূত, আর তুমি যে মিনারগুলো গড়েছ, সেগুলো তোমার বিশাল সত্তার ভিত্তি মাত্র।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "holmes-seasoned",
+   "lang": "en",
+   "by": "Oliver Wendell Holmes Sr.",
+   "text": "Knowledge and timber shouldn't be much used, till they are seasoned.",
+   "ar": "لا ينبغي الإكثار من استعمال المعرفة والخشب حتى ينضجا ويجفّا.",
+   "bn": "জ্ঞান আর কাঠ, দুটোই ভালোভাবে পাকা না হওয়া পর্যন্ত বেশি ব্যবহার করা উচিত নয়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "gibran-pain-shell",
+   "lang": "en",
+   "by": "Kahlil Gibran",
+   "text": "Your pain is the breaking of the shell that encloses your understanding.",
+   "ar": "ألمك هو انكسار القشرة التي تحيط بفهمك.",
+   "bn": "তোমার যন্ত্রণা হলো সেই খোলস ভাঙা, যা তোমার বোধকে ঘিরে রেখেছে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-planter-fears-no-sparrow",
+   "lang": "ar",
+   "by": "Egyptian proverb",
+   "text": "إللِّي يِزْرَعْ مَا يْخَافْشْ مِن الْعَصْفُورْ",
+   "en": "The one who plants is not afraid of the sparrow.",
+   "bn": "যে বীজ বোনে, সে চড়ুইকে ভয় পায় না।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "walk-before-run",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Learn to walk before you run.",
+   "ar": "تعلّم المشي قبل أن تجري.",
+   "bn": "দৌড়ানোর আগে হাঁটতে শেখো।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "bn-proverb-sitting-eating",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "বসে খেলে কুলায় না, কর‍্যে খেলে ফুরায়না।",
+   "en": "If you sit and eat, it is never enough; if you work and eat, it never runs out.",
+   "ar": "من يأكل جالسًا لا يكفيه شيء؛ ومن يعمل ويأكل لا ينفد رزقه.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "every-little-helps",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Every little helps.",
+   "ar": "كل قليلٍ يُفيد.",
+   "bn": "প্রতিটি ছোট জিনিসই কাজে লাগে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "want-of-asking",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Many things are lost for want of asking.",
+   "ar": "أشياء كثيرة تضيع لأننا لم نسأل.",
+   "bn": "না জিজ্ঞেস করার কারণে অনেক কিছু হারিয়ে যায়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-haste-chance-of-weak",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "العَجَلَةُ فُرْصَةُ العَجَزَةِ",
+   "en": "Haste is the opportunity of the incapable.",
+   "bn": "তাড়াহুড়া অক্ষমদের সুযোগ।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-hill-snow",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "গিরি যে তুষার নিজে রাখে, তার\nভার তা’রে চেপে রহে।\nগলায়ে যা দেয় ঝরনাধারায়\nচরাচর তারে বহে॥",
+   "en": "Its store of snow is the hill’s own burden,\nits outpouring of streams\nis borne by all the world.",
+   "ar": "الثلج الذي يحتفظ به الجبل لنفسه يبقى ثقلًا عليه؛ وما يذيبه ويرسله شلالات يحمله العالم كله.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "confucius-learning-thought",
+   "lang": "en",
+   "by": "Confucius",
+   "text": "Learning without thought is labour lost; thought without learning is perilous.",
+   "ar": "التعلّم بلا تفكير جهدٌ ضائع، والتفكير بلا تعلّم خطر.",
+   "bn": "চিন্তা ছাড়া শেখা পরিশ্রমের অপচয়; শেখা ছাড়া চিন্তা বিপজ্জনক।",
+   "en": "Learning without thought is labour lost; thought without learning is perilous.",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "bacon-ill-discoverers",
+   "lang": "en",
+   "by": "Francis Bacon",
+   "text": "They are ill discoverers that think there is no land, when they can see nothing but sea.",
+   "ar": "بئس المستكشفون أولئك الذين يظنون أن لا يابسة، لمجرد أنهم لا يرون إلا البحر.",
+   "bn": "যারা চারপাশে কেবল সমুদ্র দেখে ভাবে কোথাও ডাঙা নেই, তারা ভালো আবিষ্কারক নয়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "stays-in-valley",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "He that stays in the valley will not get over the hill.",
+   "ar": "من يبقى في الوادي لن يعبر التلّ.",
+   "bn": "যে উপত্যকায় বসে থাকে, সে কখনও পাহাড় পার হবে না।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-clumsy-key",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "গোঁয়ার কেবল গায়ের জোরেই বাঁকাইয়া দেয় চাবি,\nশেষকালে তার কুড়াল ধরিয়া করে মহা দাবাদাবি॥",
+   "en": "The clumsiness of power spoils the key\nand uses the pickaxe.",
+   "ar": "العنيد يلوي المفتاح بقوة جسده وحدها، ثم في النهاية يمسك الفأس ويُحدث ضجة كبيرة.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-shafii-still-water",
+   "lang": "ar",
+   "by": "Muhammad ibn Idris al-Shafiʿi",
+   "text": "إني رأيتُ وقوفَ الماء يفسدهُ\nإِنْ سَاحَ طَابَ وَإنْ لَمْ يَجْرِ لَمْ يَطِبِ",
+   "en": "I have seen that standing water spoils: if it flows it stays fresh, and if it does not run it goes stale.",
+   "bn": "দেখেছি, স্থির পানি নষ্ট হয়ে যায়; বয়ে চললে তা ভালো থাকে, না বইলে খারাপ হয়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "leonardo-acquisition-knowledge",
+   "lang": "en",
+   "by": "Leonardo da Vinci",
+   "text": "The acquisition of any knowledge is always of use to the intellect, because it may thus drive out useless things and retain the good.",
+   "ar": "اكتساب أي معرفة نافعٌ للعقل دائمًا، لأنه يستطيع بذلك أن يطرد ما لا نفع فيه ويحتفظ بالجيد.",
+   "bn": "যেকোনো জ্ঞান অর্জন বুদ্ধির জন্য সবসময় উপকারী, কারণ এতে অদরকারি জিনিস দূর হয় আর ভালোটুকু থেকে যায়।",
+   "en": "The acquisition of any knowledge is always of use to the intellect, because it may thus drive out useless things and retain the good.",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "three-physicians",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Nature, time, and patience are three great physicians.",
+   "ar": "الطبيعة والوقت والصبر ثلاثة أطباء عظام.",
+   "bn": "প্রকৃতি, সময় আর ধৈর্য তিন মহান চিকিৎসক।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "confucius-learn-as-if",
+   "lang": "en",
+   "by": "Confucius",
+   "text": "Learn as if you could not reach your object, and were always fearing also lest you should lose it.",
+   "ar": "تعلّم كأنك لن تبلغ غايتك، وكأنك تخشى دائمًا أن تفقدها.",
+   "bn": "এমনভাবে শেখো যেন লক্ষ্যে পৌঁছাতে পারবে না, আর সবসময় ভয় পাও পাছে তা হারিয়ে ফেলো।",
+   "en": "Learn as if you could not reach your object, and were always fearing also lest you should lose it.",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "franklin-mouse-cable",
+   "lang": "en",
+   "by": "Benjamin Franklin",
+   "text": "By diligence and patience, the mouse bit in two the cable.",
+   "ar": "بالمثابرة والصبر قضم الفأر الحبل الغليظ حتى قطعه نصفين.",
+   "bn": "অধ্যবসায় আর ধৈর্যে ইঁদুরও মোটা দড়ি কেটে দুই টুকরো করে ফেলে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-jasmine-bud",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "সূর্য্যপানে চেয়ে ভাবে মল্লিকামুকুল\nকখন্ ফুটিবে মোর অত বড়ো ফুল॥",
+   "en": "Looking at the sun, the jasmine bud wonders: when will I bloom into so large a flower?",
+   "ar": "برعم الياسمين ينظر إلى الشمس ويتساءل: متى أتفتح أنا زهرةً بهذا الكبر؟",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "no-royal-road",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "There is no royal road to learning.",
+   "ar": "لا طريق ملكيًا مختصرًا إلى العلم.",
+   "bn": "বিদ্যা অর্জনের কোনো রাজকীয় সহজ পথ নেই।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-kanika-build-it-yourself",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "বোলতা কহিল, ‘এ যে ক্ষুদ্র মউচাক,\nএরি তরে মধুকর এত করে জাঁক!’\nমধুকর কহে তারে, ‘তুমি এস, ভাই,\nআরো ক্ষুদ্র মউচাক রচো দেখে যাই।’",
+   "en": "The wasp thinks that the honey-hive of the neighbouring bees is too small.\nHis neighbours ask him to build one still smaller.",
+   "ar": "قال الدبور: «يا لها من خلية عسل صغيرة! ومن أجلها يتباهى النحل كل هذا التباهي!» فقالت النحلة: «تعال يا أخي، اصنع خلية أصغر منها ودعني أرى».",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "eliot-less-difficult",
+   "lang": "en",
+   "by": "George Eliot",
+   "text": "What do we live for, if it is not to make life less difficult to each other?",
+   "ar": "لماذا نعيش، إن لم يكن لنجعل الحياة أقل صعوبة بعضنا على بعض؟",
+   "bn": "আমরা কীসের জন্য বাঁচি, যদি না একে অপরের জন্য জীবনকে কম কঠিন করে তোলার জন্য?",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-clouds-hide-sun",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "মেঘের দল বিলাপ করে\nআঁধার হ’লো দেখে।\nভুলেছে বুঝি নিজেই তা’রা\nসূর্য্য দিলা ঢেকে॥",
+   "en": "My clouds sorrowing in the dark\nforget that they themselves\nhave hidden the sun.",
+   "ar": "السحب تنوح حين ترى الظلام، وقد نسيت أنها هي التي حجبت الشمس.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-prov-resolve-acting",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "قَدْ أحْزِمُ لَوْ أعْزمُ",
+   "en": "I would be wise, if only I would resolve and act.",
+   "bn": "আমি বিচক্ষণ হতে পারি, যদি সিদ্ধান্ত নিয়ে কাজে নামি।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-mutanabbi-honey-and-stings",
+   "lang": "ar",
+   "by": "Abu al-Tayyib al-Mutanabbi",
+   "text": "تُريدينَ لُقيانَ المَعَالي رَخيصَةً\nوَلا بُدّ دونَ الشّهدِ من إبَرِ النّحلِ",
+   "en": "You want to reach the heights cheaply, but before the honey there must be the bees’ stings.",
+   "bn": "তুমি সস্তায় উচ্চতা পেতে চাও, অথচ মধুর আগে মৌমাছির হুল সইতেই হয়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-experience-new-knowledge",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "فِي التَّجَارِبِ عِلْمٌ مُسْتأنَفٌ",
+   "en": "In experience there is always new knowledge.",
+   "bn": "অভিজ্ঞতায় সবসময় নতুন জ্ঞান থাকে।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "longfellow-art-of-beginning",
+   "lang": "en",
+   "by": "Henry Wadsworth Longfellow",
+   "text": "Great is the art of beginning, but greater the art is of ending; / Many a poem is marred by a superfluous verse.",
+   "ar": "عظيمٌ فنّ البداية، لكن فنّ الختام أعظم؛ فكم من قصيدة أفسدها بيتٌ زائد.",
+   "bn": "শুরু করার শিল্প মহৎ, কিন্তু শেষ করার শিল্প আরও মহৎ; বহু কবিতা একটি বাড়তি পঙ্‌ক্তিতে নষ্ট হয়ে যায়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-neglected-lamp",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "দিবসে যাহারে করিয়াছিলাম হেলা\nসেইতো আমার প্রদীপ রাতের বেলা॥",
+   "en": "What I neglected in the daytime became my lamp at night.",
+   "ar": "ما استهنتُ به في النهار صار هو مصباحي في الليل.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-saying-repetition-settles",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "إذا تكرّر الكلام على السمع تقرر في القلب",
+   "en": "When words are repeated to the ear, they settle in the heart.",
+   "bn": "কথা বারবার কানে এলে তা মনে গেঁথে যায়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "emerson-total-strength",
+   "lang": "en",
+   "by": "Ralph Waldo Emerson",
+   "text": "Of course, he who has put forth his total strength in fit actions has the richest return of wisdom.",
+   "ar": "ومن البديهي أن من بذل كامل قوته في أفعال لائقة ينال أوفر حصاد من الحكمة.",
+   "bn": "অবশ্যই, যে উপযুক্ত কাজে নিজের পুরো শক্তি ঢেলে দিয়েছে, সে-ই প্রজ্ঞার সবচেয়ে সমৃদ্ধ প্রতিদান পায়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "many-hands",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Many hands make light work.",
+   "ar": "الأيدي الكثيرة تجعل العمل خفيفًا.",
+   "bn": "অনেক হাতে কাজ হালকা হয়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "carlyle-found-his-work",
+   "lang": "en",
+   "by": "Thomas Carlyle",
+   "text": "Blessed is he who has found his work; let him ask no other blessedness.",
+   "ar": "سعيدٌ من وجد عمله؛ فلا يطلب سعادة غيرها.",
+   "bn": "সে-ই সৌভাগ্যবান, যে নিজের কাজ খুঁজে পেয়েছে; তার আর অন্য কোনো সৌভাগ্য চাওয়ার দরকার নেই।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "wise-men-learn",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Wise men learn by other men's harms, fools by their own.",
+   "ar": "العقلاء يتعلّمون من مصائب غيرهم، والحمقى من مصائبهم.",
+   "bn": "জ্ঞানীরা শেখে অন্যের ক্ষতি দেখে, বোকারা নিজের ক্ষতি থেকে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "rome-not-built",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Rome wasn't built in a day.",
+   "ar": "روما لم تُبنَ في يوم واحد.",
+   "bn": "রোম এক দিনে তৈরি হয়নি।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ruskin-work-first",
+   "lang": "en",
+   "by": "John Ruskin",
+   "text": "Work first, and then rest.",
+   "ar": "اعمل أولًا ثم استرح.",
+   "bn": "আগে কাজ, তারপর বিশ্রাম।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "bn-proverb-think-before-work",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "সাত পাঁচ ভেবে কর্ম্ম করা।",
+   "en": "Think it over every which way, then do the work.",
+   "ar": "فكّر في الأمر من كل وجه، ثم اعمل.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "slow-and-steady",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Slow and steady wins the race.",
+   "ar": "البطء والثبات يفوزان بالسباق.",
+   "bn": "ধীর কিন্তু অবিচল চলাই দৌড়ে জেতে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "bn-proverb-time-passed",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "সময় বহিয়া গেলে অসময়ে কিছু হয় না।",
+   "en": "Once the time has gone by, nothing can be done out of season.",
+   "ar": "إذا فات الوقت، فلا شيء يُنجز في غير أوانه.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "time-and-tide",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Time and tide wait for no man.",
+   "ar": "الوقت والمدّ لا ينتظران أحدًا.",
+   "bn": "সময় আর স্রোত কারও জন্য অপেক্ষা করে না।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "longfellow-something-attempted",
+   "lang": "en",
+   "by": "Henry Wadsworth Longfellow",
+   "text": "Something attempted, something done, / Has earned a night's repose.",
+   "ar": "شيءٌ حاولتَه، وشيءٌ أنجزتَه، فاستحققتَ راحة الليل.",
+   "bn": "কিছু চেষ্টা করা হলো, কিছু করা হলো, তাই রাতের বিশ্রাম অর্জিত হলো।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-summer-cloud",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "سَحَابَةُ صَيْفٍ عَنْ قَلِيلٍ تَقَشَّعُ",
+   "en": "A summer cloud soon clears away.",
+   "bn": "গ্রীষ্মের মেঘ অল্পক্ষণেই কেটে যায়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "vidyasagar-study-brings-happiness",
+   "lang": "bn",
+   "by": "Ishwar Chandra Vidyasagar",
+   "text": "যাহারা মন দিয়া লেখা পড়া শিখে, তাহারা চির কাল সুখে থাকে।",
+   "en": "Those who learn with their whole mind are happy all their lives.",
+   "ar": "الذين يتعلمون بكل انتباههم يعيشون سعداء طوال حياتهم.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "bn-proverb-fishing-mud",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "মাছ ধরিতে গেলেই কাদা গায় লাগে।",
+   "en": "Go out to catch fish, and you will get mud on you.",
+   "ar": "من يذهب لصيد السمك لا بد أن يصيبه الطين.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-shafii-young-but-learned",
+   "lang": "ar",
+   "by": "Muhammad ibn Idris al-Shafiʿi",
+   "text": "وإن صغير القوم إن كان عالما\nكبير إذا ردت إليه المحافل",
+   "en": "The youngest among the people, if learned, is great when the gatherings turn to him.",
+   "bn": "দলের সবচেয়ে ছোটজনও যদি জ্ঞানী হয়, সভা যখন তার দিকে ফেরে তখন সে-ই বড়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-kanika-word-and-work",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "বাণী কহে, ‘তোমারে যখন দেখি, কাজ,\nআপনার শূন্যতায় বড়ো পাই লাজ।’\nকাজ শুনি কহে, ‘অয়ি পরিপূর্ণা বাণী,\nনিজেরে তোমার কাছে দীন বলে জানি।’",
+   "en": "Word said: \"Work, when I see you I am ashamed of my emptiness.\" Work heard and said: \"O perfect Word, before you I know myself to be poor.\"",
+   "ar": "قالت الكلمة: «يا عمل، حين أراك أخجل من فراغي». فلما سمع العمل قال: «أيتها الكلمة الكاملة، أعرف نفسي فقيرًا أمامك».",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "smiles-labour-blessing",
+   "lang": "en",
+   "by": "Samuel Smiles",
+   "text": "Labour is not only a necessity and a duty, but a blessing: only the idler feels it to be a curse.",
+   "ar": "العمل ليس ضرورة وواجبًا فحسب، بل نعمة أيضًا؛ ولا يراه لعنةً إلا الكسول.",
+   "bn": "পরিশ্রম কেবল প্রয়োজন আর দায়িত্ব নয়, এটি আশীর্বাদও; কেবল অলস মানুষই একে অভিশাপ মনে করে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "longfellow-heights",
+   "lang": "en",
+   "by": "Henry Wadsworth Longfellow",
+   "text": "The heights by great men reached and kept / Were not attained by sudden flight, / But they, while their companions slept, / Were toiling upward in the night.",
+   "ar": "القمم التي بلغها العظماء وحافظوا عليها لم يصلوا إليها بقفزة مفاجئة، بل كانوا، بينما رفاقهم نيام، يكدحون صاعدين في الليل.",
+   "bn": "মহৎ মানুষেরা যে উচ্চতায় পৌঁছে টিকে ছিলেন, তা হঠাৎ উড়ে গিয়ে পাওয়া নয়; সঙ্গীরা যখন ঘুমিয়ে, তাঁরা তখন রাতভর পরিশ্রম করে ওপরে উঠছিলেন।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-patience-moves-mountains",
+   "lang": "ar",
+   "by": "Egyptian proverb",
+   "text": "طُولْةِ الْبَالْ تهِدِّ الْجِبَالْ",
+   "en": "Patience brings down mountains.",
+   "bn": "ধৈর্য পাহাড়ও ভেঙে দেয়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "huxley-gallery",
+   "lang": "en",
+   "by": "Thomas Henry Huxley",
+   "text": "To a person uninstructed in natural history, his country or sea-side stroll is a walk through a gallery filled with wonderful works of art, nine-tenths of which have their faces turned to the wall.",
+   "ar": "لمن لم يتعلّم التاريخ الطبيعي، تكون نزهته في الريف أو على الشاطئ جولةً في معرضٍ مليء بالأعمال الفنية الرائعة، تسعة أعشارها وجوهها إلى الجدار.",
+   "bn": "প্রকৃতিবিজ্ঞানে অশিক্ষিত মানুষের কাছে গ্রামে বা সমুদ্রতীরে হাঁটা যেন চমৎকার শিল্পকর্মে ভরা এক গ্যালারিতে হাঁটা, যার দশ ভাগের নয় ভাগের মুখ দেয়ালের দিকে ফেরানো।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "emerson-book-delight",
+   "lang": "en",
+   "by": "Ralph Waldo Emerson",
+   "text": "In the highest civilization the book is still the highest delight.",
+   "ar": "في أرقى الحضارات يبقى الكتاب أسمى المتع.",
+   "bn": "সবচেয়ে উন্নত সভ্যতাতেও বই-ই সবচেয়ে বড় আনন্দ।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-knowledge-in-hearts",
+   "lang": "ar",
+   "by": "Egyptian proverb",
+   "text": "اِلْعِلمْ فِي الصُّدورْ مُوشْ فِي السُّطُورْ",
+   "en": "Knowledge lives in hearts, not in lines on a page.",
+   "bn": "জ্ঞান থাকে অন্তরে, পাতার লাইনে নয়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-kanika-bamboo-bows",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "কহিল কঞ্চির বেড়া, ‘ওগো পিতামহ\nবাঁশবন, নুয়ে কেন পড় অহরহ।\nআমরা তোমারি বংশে ছোটো ছোটো ডাল,\nতবু মাথা উঁচু করে থাকি চিরকাল।’\nবাঁশ কহে, ‘ভেদ তাই ছোটোতে বড়োতে—\nনত হই, ছোটো নাহি হই কোনোমতে।’",
+   "en": "The fence of twigs said: \"Grandfather bamboo, why do you always bow? We are small branches of your family, yet we hold our heads high.\" The bamboo said: \"That is the difference between small and great: I bow, but I never become small.\"",
+   "ar": "قال سياج الأغصان: «يا جدّنا البامبو، لماذا تنحني دائمًا؟ نحن من نسلك أغصان صغيرة ونرفع رؤوسنا دائمًا». قال البامبو: «هذا هو الفرق بين الصغير والكبير: أنحني، ولا أصغر أبدًا».",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "bn-proverb-weaver-slowly",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "ধীরে ধীরে বুনে, তাঁতি সকল জিনে।",
+   "en": "Weaving slowly, steadily, the weaver wins over all.",
+   "ar": "بالنسج على مهل يتغلب الحائك على الجميع.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-prov-as-you-sow",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "كَمَا تَزْرَعُ تحصُدُ",
+   "en": "As you sow, so you reap.",
+   "bn": "যেমন বুনবে, তেমন কাটবে।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "carlyle-seed-sown",
+   "lang": "en",
+   "by": "Thomas Carlyle",
+   "text": "All work is as seed sown; it grows and spreads, and sows itself anew.",
+   "ar": "كل عمل كبذرة مزروعة؛ تنمو وتنتشر، ثم تزرع نفسها من جديد.",
+   "bn": "প্রতিটি কাজ বোনা বীজের মতো; তা বেড়ে ওঠে, ছড়িয়ে পড়ে, আর নিজেকে আবার নতুন করে বোনে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "pope-true-ease",
+   "lang": "en",
+   "by": "Alexander Pope",
+   "text": "True ease in writing comes from art, not chance, / As those move easiest who have learn'd to dance.",
+   "ar": "السهولة الحقة في الكتابة تأتي من الصنعة لا من المصادفة، كما أن أخفّ الناس حركةً هم من تعلّموا الرقص.",
+   "bn": "লেখায় সত্যিকারের সাবলীলতা আসে চর্চা থেকে, ভাগ্য থেকে নয়; যেমন যারা নাচ শিখেছে, তারাই সবচেয়ে সহজে চলাফেরা করে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-tomorrow-is-near",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "إِنّ غَداً لنَاظِرِهِ قَرِيبُ",
+   "en": "Tomorrow is near for the one who waits for it.",
+   "bn": "যে অপেক্ষা করে, তার কাছে আগামীকাল খুব কাছে।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "silver-lining",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Every cloud has a silver lining.",
+   "ar": "لكل غيمة حافةٌ فضية.",
+   "bn": "প্রতিটি মেঘের কিনারে রুপালি রেখা থাকে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-shafii-no-sorrow-lasts",
+   "lang": "ar",
+   "by": "Muhammad ibn Idris al-Shafiʿi",
+   "text": "وَلا حُزْنٌ يَدُومُ وَلا سُرورٌ\nولا بؤسٌ عليكَ ولا رخاءُ",
+   "en": "No sorrow lasts and no joy lasts; no hardship stays with you, and no ease.",
+   "bn": "কোনো দুঃখ চিরকাল থাকে না, কোনো আনন্দও না; কোনো কষ্টও চিরস্থায়ী নয়, স্বাচ্ছন্দ্যও নয়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-sea-of-danger",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "হে মহাসাগর বিপদের লোভ দিয়া\nভুলায়ে বাহির করেছ মানবহিয়া।\nনিত্য তোমার ভয়ের ভীষণ বাণী\nদুঃসাহসের পথে তারে আনে টানি॥",
+   "en": "The sea of danger, doubt and denial\naround man’s little island of certainty\nchallenges him across into the unknown.",
+   "ar": "أيها المحيط العظيم، بإغراء الخطر أخرجتَ قلب الإنسان من بيته؛ وكلماتك المخيفة كل يوم تجذبه إلى طريق الجرأة.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-shafii-scholar-by-deeds",
+   "lang": "ar",
+   "by": "Muhammad ibn Idris al-Shafiʿi",
+   "text": "إن الفقيه هو الفقيه بفعله\nليس الفقيه بنطقه ومقاله",
+   "en": "The learned person is learned by what he does, not by what he says.",
+   "bn": "জ্ঞানী মানুষ তার কাজে জ্ঞানী, শুধু কথায় নয়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "leonardo-practice-without-science",
+   "lang": "en",
+   "by": "Leonardo da Vinci",
+   "text": "Those who fall in love with practice without science are like a sailor who enters a ship without a helm or a compass, and who never can be certain whither he is going.",
+   "ar": "الذين يولعون بالممارسة دون علم كبحّارٍ يركب سفينة بلا دفّة ولا بوصلة، فلا يكون أبدًا على يقين من وجهته.",
+   "bn": "যারা বিজ্ঞান ছাড়া কেবল অনুশীলনে মজে থাকে, তারা হাল বা কম্পাস ছাড়া জাহাজে ওঠা নাবিকের মতো, যে কখনও নিশ্চিত হতে পারে না সে কোথায় যাচ্ছে।",
+   "en": "Those who fall in love with practice without science are like a sailor who enters a ship without a helm or a compass, and who never can be certain whither he is going.",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ruskin-science-facts",
+   "lang": "en",
+   "by": "John Ruskin",
+   "text": "The work of science is to substitute facts for appearances, and demonstrations for impressions.",
+   "ar": "عمل العلم أن يضع الحقائق مكان المظاهر، والبراهين مكان الانطباعات.",
+   "bn": "বিজ্ঞানের কাজ হলো বাহ্যিক চেহারার জায়গায় তথ্য, আর ধারণার জায়গায় প্রমাণ বসানো।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-shabbi-climb-mountains",
+   "lang": "ar",
+   "by": "Abu al-Qasim al-Shabbi",
+   "text": "ومن يتهيب صعود الجبال\nيعش أبَدَ الدهر بين الحفرْ",
+   "en": "Whoever is afraid to climb the mountains will live forever among the hollows.",
+   "bn": "যে পাহাড়ে চড়তে ভয় পায়, সে চিরকাল খাদের মধ্যেই থেকে যায়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-consultation-first",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "أوَّلُ الحَزْمِ المَشُورَةُ",
+   "en": "The first step of good judgement is asking for advice.",
+   "bn": "বিচক্ষণতার প্রথম ধাপ হলো পরামর্শ নেওয়া।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "nightingale-practical-beginning",
+   "lang": "en",
+   "by": "Florence Nightingale",
+   "text": "I never lose an opportunity of urging a practical beginning, however small, for it is wonderful how often in such matters the mustard-seed germinates and roots itself.",
+   "ar": "لا أفوّت فرصةً للحثّ على بداية عملية، مهما كانت صغيرة، فمن العجيب كم مرةً تنبت حبة الخردل في مثل هذه الأمور وتضرب جذورها.",
+   "bn": "যত ছোটই হোক, একটা বাস্তব শুরুর জন্য তাগিদ দেওয়ার কোনো সুযোগ আমি হাতছাড়া করি না, কারণ আশ্চর্যের বিষয়, এমন ক্ষেত্রে সরষের দানা কত প্রায়ই অঙ্কুরিত হয়ে শিকড় গেড়ে বসে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-shafii-serve-knowledge",
+   "lang": "ar",
+   "by": "Muhammad ibn Idris al-Shafiʿi",
+   "text": "العلم من فضله لمن خدمه\nأن يجعل الناس كلهم خدمه",
+   "en": "Part of the gift of knowledge to the one who serves it: it makes everyone come to serve him.",
+   "bn": "জ্ঞানের এক মহিমা হলো, যে তার সেবা করে, জ্ঞান সবাইকে তার সেবায় নিয়ে আসে।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-seek-and-win",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "اطْلُبْ تَظْفَرْ",
+   "en": "Seek, and you will succeed.",
+   "bn": "চেষ্টা করো, সফল হবে।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "franklin-genius-education",
+   "lang": "en",
+   "by": "Benjamin Franklin",
+   "text": "Genius without education is like silver in the mine.",
+   "ar": "الموهبة بلا تعليم كالفضة في المنجم.",
+   "bn": "শিক্ষা ছাড়া প্রতিভা খনিতে পড়ে থাকা রুপার মতো।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "franklin-lost-time",
+   "lang": "en",
+   "by": "Benjamin Franklin",
+   "text": "Lost Time is never found again.",
+   "ar": "الوقت الضائع لا يُستعاد أبدًا.",
+   "bn": "হারানো সময় আর কখনও ফিরে পাওয়া যায় না।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "vidyasagar-effort-to-learn",
+   "lang": "bn",
+   "by": "Ishwar Chandra Vidyasagar",
+   "text": "শ্রম না করিলে, লেখা পড়া হয় না। যে বালক শ্রম করে, সেই লেখা পড়া শিখিতে পারে। শ্রম কর, তুমিও লেখা পড়া শিখিতে পারিবে।",
+   "en": "Without hard work there is no learning. The child who works hard is the one who learns. Work hard, and you too will be able to learn.",
+   "ar": "بلا جهد لا يكون تعلّم. الطفل الذي يجتهد هو الذي يتعلم. اجتهد، وستتمكن أنت أيضًا من التعلم.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "try-try-again",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "If at first you don't succeed, try, try again.",
+   "ar": "إن لم تنجح في المرة الأولى، فحاول ثم حاول من جديد.",
+   "bn": "প্রথমবার না পারলে চেষ্টা করো, আবার চেষ্টা করো।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "thoreau-finest-workers",
+   "lang": "en",
+   "by": "Henry David Thoreau",
+   "text": "The finest workers in stone are not copper or steel tools, but the gentle touches of air and water working at their leisure with a liberal allowance of time.",
+   "ar": "أمهر من ينحت الحجر ليست أدوات النحاس أو الفولاذ، بل لمسات الهواء والماء الرقيقة تعمل على مهل وقد مُنحت وقتًا وافرًا.",
+   "bn": "পাথরের সবচেয়ে দক্ষ কারিগর তামা বা ইস্পাতের যন্ত্র নয়, বরং বাতাস আর পানির কোমল ছোঁয়া, যা অঢেল সময় নিয়ে ধীরে ধীরে কাজ করে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "stevenson-travel-hopefully",
+   "lang": "en",
+   "by": "Robert Louis Stevenson",
+   "text": "To travel hopefully is a better thing than to arrive.",
+   "ar": "أن تسافر وأنت مفعم بالأمل خيرٌ من أن تصل.",
+   "bn": "আশা নিয়ে পথ চলা পৌঁছে যাওয়ার চেয়েও ভালো।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "carlyle-university",
+   "lang": "en",
+   "by": "Thomas Carlyle",
+   "text": "The true University of these days is a Collection of Books.",
+   "ar": "الجامعة الحقيقية في هذا الزمان هي مجموعة من الكتب.",
+   "bn": "এ যুগের আসল বিশ্ববিদ্যালয় হলো বইয়ের একটি সংগ্রহ।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "washington-help-someone",
+   "lang": "en",
+   "by": "Booker T. Washington",
+   "text": "I think I have learned that the best way to lift one's self up is to help someone else.",
+   "ar": "أظن أنني تعلّمت أن أفضل طريقة لترتقي بنفسك هي أن تساعد غيرك.",
+   "bn": "আমার মনে হয় আমি শিখেছি, নিজেকে ওপরে তোলার সবচেয়ে ভালো উপায় হলো অন্য কাউকে সাহায্য করা।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "carlyle-self-activity",
+   "lang": "en",
+   "by": "Thomas Carlyle",
+   "text": "The Book had in a high degree excited us to self-activity, which is the best effect of any book.",
+   "ar": "لقد حفّزنا الكتاب كثيرًا على العمل الذاتي، وهذا أفضل أثر لأي كتاب.",
+   "bn": "বইটি আমাদের নিজে থেকে কাজে নামতে প্রবলভাবে উদ্বুদ্ধ করেছিল, আর যেকোনো বইয়ের এটাই সবচেয়ে ভালো প্রভাব।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-both-ends-of-knowledge",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "بَلَغ في العِلْمِ أَطْوَرَيْهِ",
+   "en": "He reached both limits of knowledge, its beginning and its end.",
+   "bn": "সে জ্ঞানের শুরু থেকে শেষ সীমা পর্যন্ত পৌঁছেছে।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "alcott-sail-my-ship",
+   "lang": "en",
+   "by": "Louisa May Alcott",
+   "text": "I'm not afraid of storms, for I'm learning how to sail my ship.",
+   "ar": "لستُ خائفةً من العواصف، فأنا أتعلّم كيف أقود سفينتي.",
+   "bn": "আমি ঝড়কে ভয় পাই না, কারণ আমি আমার জাহাজ চালাতে শিখছি।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-kanika-moss-boast",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "শৈবাল দিঘিরে বলে উচ্চ করি শির,\n‘লিখে রেখো, এক ফোঁটা দিলেম শিশির।’",
+   "en": "The moss, head held high, said to the pond: \"Write it down: I gave you one drop of dew.\"",
+   "ar": "قالت الطحالب للبركة رافعةً رأسها: «سجّلي أني أعطيتك قطرة ندى».",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "knowledge-is-power",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Knowledge is power.",
+   "ar": "المعرفة قوة.",
+   "bn": "জ্ঞানই শক্তি।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-persistence-success",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "أَوْلَى الأمور بِالنَّجَاحِ المُواظَبَةُ والإلحاحُ",
+   "en": "What most deserves success is steady work and persistence.",
+   "bn": "সাফল্যের সবচেয়ে যোগ্য হলো নিয়মিত লেগে থাকা আর অধ্যবসায়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "emerson-every-man-master",
+   "lang": "en",
+   "by": "Ralph Waldo Emerson",
+   "text": "Shall I tell you the secret of the true scholar? It is this: Every man I meet is my master in some point, and in that I learn of him.",
+   "ar": "أأخبرك بسرّ العالِم الحق؟ هو هذا: كل إنسان ألقاه أستاذٌ لي في أمرٍ ما، وفي ذلك الأمر أتعلّم منه.",
+   "bn": "সত্যিকারের শিক্ষার্থীর রহস্যটা বলব? সেটা এই: যার সঙ্গেই দেখা হয়, কোনো না কোনো বিষয়ে সে আমার গুরু, আর সেই বিষয়ে আমি তার কাছ থেকে শিখি।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "stevenson-write-what-you-mean",
+   "lang": "en",
+   "by": "Robert Louis Stevenson",
+   "text": "The difficulty of literature is not to write, but to write what you mean; not to affect your reader, but to affect him precisely as you wish.",
+   "ar": "صعوبة الأدب ليست في الكتابة، بل في أن تكتب ما تعنيه؛ وليست في أن تؤثّر في قارئك، بل في أن تؤثّر فيه كما تريد تمامًا.",
+   "bn": "সাহিত্যের কঠিন দিক লেখা নয়, বরং যা বোঝাতে চাও ঠিক তা লেখা; পাঠককে নাড়া দেওয়া নয়, বরং ঠিক যেভাবে চাও সেভাবে নাড়া দেওয়া।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-hasty-not-praised",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "لاَ يُوجَدُ العَجُولَ مَحْمُودَاً",
+   "en": "The hasty one is never found praised.",
+   "bn": "তাড়াহুড়াকারী কখনো প্রশংসা পায় না।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "pope-understand-too-soon",
+   "lang": "en",
+   "by": "Alexander Pope",
+   "text": "Some people will never learn anything, for this reason, because they understand everything too soon.",
+   "ar": "بعض الناس لن يتعلّموا شيئًا أبدًا، والسبب أنهم يفهمون كل شيء بسرعة مفرطة.",
+   "bn": "কিছু মানুষ কখনও কিছু শিখবে না, কারণ তারা সবকিছু বড্ড তাড়াতাড়ি বুঝে ফেলে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "locke-experience",
+   "lang": "en",
+   "by": "John Locke",
+   "text": "No man's knowledge here can go beyond his experience.",
+   "ar": "لا يمكن لمعرفة إنسان هنا أن تتجاوز تجربته.",
+   "bn": "এখানে কোনো মানুষের জ্ঞান তার অভিজ্ঞতার সীমা ছাড়িয়ে যেতে পারে না।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "thoreau-industrious",
+   "lang": "en",
+   "by": "Henry David Thoreau",
+   "text": "It is not enough to be industrious; so are the ants. What are you industrious about?",
+   "ar": "لا يكفي أن تكون مجتهدًا؛ فالنمل مجتهد أيضًا. السؤال: فيمَ تجتهد؟",
+   "bn": "শুধু পরিশ্রমী হওয়া যথেষ্ট নয়; পিঁপড়েরাও পরিশ্রমী। প্রশ্ন হলো, তুমি কীসের জন্য পরিশ্রম করছ?",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-shawqi-brave-minds",
+   "lang": "ar",
+   "by": "Ahmad Shawqi",
+   "text": "إِنَّ الشَجاعَةَ في القُلوبِ كَثيرَةٌ\nوَوَجَدتُ شُجعانَ العُقولِ قَليلا",
+   "en": "Courage of the heart is common, but I have found few who are brave in mind.",
+   "bn": "হৃদয়ের সাহস অনেকেরই আছে, কিন্তু চিন্তায় সাহসী মানুষ খুব কমই পেয়েছি।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "holmes-province-knowledge",
+   "lang": "en",
+   "by": "Oliver Wendell Holmes Sr.",
+   "text": "It is the province of knowledge to speak and it is the privilege of wisdom to listen.",
+   "ar": "من شأن المعرفة أن تتكلم، ومن امتياز الحكمة أن تُصغي.",
+   "bn": "কথা বলা জ্ঞানের এখতিয়ার, আর শোনা প্রজ্ঞার সৌভাগ্য।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "bn-proverb-sorrow-then-joy",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "আগে দুঃখ পিছে সুখ।",
+   "en": "First hardship, then happiness.",
+   "ar": "أولًا المشقة، ثم السعادة.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-prov-patience-reaches-hope",
+   "lang": "ar",
+   "by": "Egyptian proverb",
+   "text": "طُولْةِ الْبَالْ تِبَلّغِ الأَمَلْ",
+   "en": "Patience brings you to what you hope for.",
+   "bn": "ধৈর্য আশার কাছে পৌঁছে দেয়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "leonardo-river-time",
+   "lang": "en",
+   "by": "Leonardo da Vinci",
+   "text": "The water you touch in a river is the last of that which has passed, and the first of that which is coming. Thus it is with time present.",
+   "ar": "الماء الذي تلمسه في النهر هو آخر ما مضى وأول ما هو آتٍ. وكذلك هو الزمن الحاضر.",
+   "bn": "নদীতে যে পানি তুমি ছোঁও, তা চলে যাওয়া পানির শেষটুকু আর আসতে থাকা পানির প্রথমটুকু। বর্তমান সময়ও ঠিক তেমন।",
+   "en": "The water you touch in a river is the last of that which has passed, and the first of that which is coming. Thus it is with time present.",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-glad-of-flight",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "আকাশে তো আমি রাখি নাই, মোর\nউড়িবার ইতিহাস।\nতবু, উড়েছিনু এই মোর উল্লাস॥",
+   "en": "I have no trace of wings in the air,\nbut I am glad I had my flight.",
+   "ar": "لم أترك في السماء تاريخ طيراني، ومع ذلك فقد طرتُ، وهذه بهجتي.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "tagore-kanika-endless-question",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "‘হে সমুদ্র, চিরকাল কী তোমার ভাষা।’\nসমুদ্র কহিল, ‘মোর অনন্ত জিজ্ঞাসা।’\n‘কিসের স্তব্ধতা তব, ওগো গিরিবর।’\nহিমাদ্রি কহিল, ‘মোর চির-নিরুত্তর।’",
+   "en": "\"O sea, what has always been your language?\" The sea said: \"My endless question.\" \"What is your silence, great mountain?\" The Himalaya said: \"My everlasting no-answer.\"",
+   "ar": "«أيها البحر، ما لغتك منذ الأزل؟» قال البحر: «سؤالي الذي لا ينتهي». «وما سرّ سكونك أيها الجبل العظيم؟» قالت الهملايا: «جوابي الذي لا يُقال أبدًا».",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "vidyasagar-right-work-right-time",
+   "lang": "bn",
+   "by": "Ishwar Chandra Vidyasagar",
+   "text": "সে কখনও আলস্যে কাল কাটায় না, যে সময়ের যে কাজ, মন দিয়া তাহা করে।",
+   "en": "He never passes his time in idleness; whatever the work of the hour, he does it with his whole mind.",
+   "ar": "لا يضيّع وقته في الكسل أبدًا؛ وأيًّا كان عمل الساعة، يؤدّيه بكل انتباهه.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-shafii-bitter-hour-of-learning",
+   "lang": "ar",
+   "by": "Muhammad ibn Idris al-Shafiʿi",
+   "text": "ومنْ لم يذق مرَّ التعلمِ ساعةً\nتجرَّعَ ذلَّ الجهل طولَ حياته",
+   "en": "Whoever never tastes the bitterness of learning for an hour will swallow the humiliation of ignorance all his life.",
+   "bn": "যে এক ঘণ্টার জন্যও শেখার তিক্ততা সয় না, সে সারা জীবন অজ্ঞতার অপমান গিলতে থাকে।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "leonardo-science-captain",
+   "lang": "en",
+   "by": "Leonardo da Vinci",
+   "text": "Science is the captain, and practice the soldiers.",
+   "ar": "العلم هو القائد، والممارسة هي الجنود.",
+   "bn": "বিজ্ঞান হলো সেনাপতি, আর অনুশীলন তার সৈন্য।",
+   "en": "Science is the captain, and practice the soldiers.",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-mutanabbi-small-great-eyes",
+   "lang": "ar",
+   "by": "Abu al-Tayyib al-Mutanabbi",
+   "text": "وَتَعْظُمُ في عَينِ الصّغيرِ صغارُها\nوَتَصْغُرُ في عَين العَظيمِ العَظائِمُ",
+   "en": "Small things look great to the small, and great things look small to the great.",
+   "bn": "ছোট মনের কাছে ছোট জিনিসও বড় দেখায়, আর বড় মনের কাছে বড় কাজও ছোট মনে হয়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "holmes-habit-fuel",
+   "lang": "en",
+   "by": "Oliver Wendell Holmes Sr.",
+   "text": "Now habit is a labor-saving invention which enables a man to get along with less fuel,—that is all; for fuel is force.",
+   "ar": "العادة اختراعٌ يوفّر الجهد، يُمكّن الإنسان من المضيّ بوقود أقل، وهذا كل شيء؛ فالوقود هو القوة.",
+   "bn": "অভ্যাস হলো শ্রম বাঁচানোর এক আবিষ্কার, যা মানুষকে কম জ্বালানিতে চলতে দেয়, এই যা; কারণ জ্বালানিই শক্তি।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-level-road",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "مَنْ سَلَكَ الجَدَدَ أمِنَ العِثَار",
+   "en": "Whoever keeps to level ground is safe from stumbling.",
+   "bn": "যে সমতল পথে চলে, সে হোঁচট খায় না।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "bn-proverb-patience-bears-fruit",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "সবুরে মেওয়া ফলে।",
+   "en": "Patience bears sweet fruit.",
+   "ar": "بالصبر تنضج الثمار الحلوة.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "vidyasagar-focus-when-studying",
+   "lang": "bn",
+   "by": "Ishwar Chandra Vidyasagar",
+   "text": "যখন পড়িতে বসিবে, অন্য দিকে মন দিবে না।",
+   "en": "When you sit down to study, do not let your mind wander elsewhere.",
+   "ar": "حين تجلس للدراسة، لا تشغل ذهنك بشيء آخر.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "practice-makes-perfect",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Practice makes perfect.",
+   "ar": "الممارسة تصنع الإتقان.",
+   "bn": "অনুশীলনেই দক্ষতা আসে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "vidyasagar-daily-study",
+   "lang": "bn",
+   "by": "Ishwar Chandra Vidyasagar",
+   "text": "যে ছাত্র প্রত্যহ মন দিয়া লেখা পড়া শিখে, সে সকলের প্রিয় হয়।",
+   "en": "The student who learns attentively every day becomes dear to everyone.",
+   "ar": "الطالب الذي يتعلم بانتباه كل يوم يصبح محبوبًا عند الجميع.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "haste-makes-waste",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Haste makes waste.",
+   "ar": "العجلة تُورث الهدر.",
+   "bn": "তাড়াহুড়োয় অপচয় হয়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-rest-before-tired",
+   "lang": "ar",
+   "by": "Egyptian proverb",
+   "text": "حُطّ قَبْلِ مَا تِتْعَبْ وِشِيِلْ قَبْلِ مَا تِسْتَريحْ",
+   "en": "Put the load down before you are worn out, and lift it again before you grow too rested.",
+   "bn": "ক্লান্ত হয়ে পড়ার আগে বোঝা নামাও, আর বেশি আরাম পেয়ে যাওয়ার আগেই আবার তোলো।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "make-hay",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Make hay while the sun shines.",
+   "ar": "جفّف القشّ ما دامت الشمس مشرقة.",
+   "bn": "রোদ থাকতে থাকতে খড় শুকিয়ে নাও।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "nothing-ventured",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Nothing ventured, nothing gained.",
+   "ar": "من لا يغامر لا يكسب.",
+   "bn": "ঝুঁকি না নিলে কিছুই পাওয়া যায় না।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-two-minds-better",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "عِلْمَان خَيْرٌ مِنْ عِلْمٍ",
+   "en": "Two people’s knowledge is better than one’s.",
+   "bn": "একজনের জ্ঞানের চেয়ে দুজনের জ্ঞান ভালো।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-dew-on-leaf",
+   "lang": "en",
+   "by": "Rabindranath Tagore",
+   "text": "Let your life lightly dance on the edges of Time like dew on the tip of a leaf.",
+   "ar": "دع حياتك ترقص بخفة على حواف الزمن، كقطرة ندى على طرف ورقة.",
+   "bn": "তোমার জীবন সময়ের কিনারে হালকা পায়ে নাচুক, পাতার ডগায় শিশিরের মতো।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "bn-proverb-shirk-and-fall-short",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "ফাকি দিলে ফাকে পড়িতে হয়।",
+   "en": "Whoever shirks will find himself falling short.",
+   "ar": "من يتهرب من العمل يجد نفسه في النقص.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "leonardo-wisdom-experience",
+   "lang": "en",
+   "by": "Leonardo da Vinci",
+   "text": "Wisdom is the daughter of experience.",
+   "ar": "الحكمة ابنة التجربة.",
+   "bn": "প্রজ্ঞা অভিজ্ঞতার কন্যা।",
+   "en": "Wisdom is the daughter of experience.",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "longfellow-knock-long",
+   "lang": "en",
+   "by": "Henry Wadsworth Longfellow",
+   "text": "Perseverance is a great element of success. If you only knock long enough and loud enough at the gate, you are sure to wake up somebody.",
+   "ar": "المثابرة عنصر عظيم من عناصر النجاح. إن طرقتَ الباب طويلًا بما يكفي وبقوة كافية، فلا بد أن توقظ أحدًا.",
+   "bn": "অধ্যবসায় সাফল্যের এক বড় উপাদান। দরজায় যথেষ্ট সময় ধরে আর যথেষ্ট জোরে কড়া নাড়লে কাউকে না কাউকে জাগাবেই।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "experience-best-teacher",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Experience is the best teacher.",
+   "ar": "التجربة خير معلّم.",
+   "bn": "অভিজ্ঞতাই সেরা শিক্ষক।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-kanika-beginning-and-end",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "শেষ কহে, ‘একদিন সব শেষ হবে,\nহে আরম্ভ, বৃথা তব অহংকার তবে।’\nআরম্ভ কহিল, ‘ভাই, যেথা শেষ হয়\nসেইখানে পুনরায় আরম্ভ-উদয়।’",
+   "en": "The End said: \"One day everything will end, so your pride, Beginning, is vain.\" The Beginning said: \"Brother, wherever an end comes, a beginning rises there again.\"",
+   "ar": "قالت النهاية: «يومًا ما سينتهي كل شيء، فغرورك يا بداية باطل». قالت البداية: «يا أخي، حيث تكون النهاية يكون هناك بدء جديد».",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-prov-from-the-seed-the-tree",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "مِنَ الحَبَّةِ تَنْشَأ الشَّجَرَةُ",
+   "en": "From the seed the tree grows.",
+   "bn": "বীজ থেকেই গাছ জন্মায়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-knowing-better-than-not",
+   "lang": "ar",
+   "by": "Egyptian proverb",
+   "text": "الْعِلْمْ بِالشَّيء وَلَا الجَهْلْ بُهْ",
+   "en": "Knowing a thing is better than not knowing it.",
+   "bn": "কোনো কিছু না জানার চেয়ে জানা ভালো।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "thoreau-advance-confidently",
+   "lang": "en",
+   "by": "Henry David Thoreau",
+   "text": "If one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours.",
+   "ar": "من يتقدّم بثقة نحو أحلامه، ويسعى ليعيش الحياة التي تخيّلها، سيلقى نجاحًا لا يُتوقَّع في الأيام العادية.",
+   "bn": "কেউ যদি আত্মবিশ্বাসের সঙ্গে নিজের স্বপ্নের দিকে এগোয় এবং কল্পনার জীবনটা যাপন করার চেষ্টা করে, সে এমন সাফল্য পাবে যা সাধারণ সময়ে অপ্রত্যাশিত।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-shafii-bear-the-teacher",
+   "lang": "ar",
+   "by": "Muhammad ibn Idris al-Shafiʿi",
+   "text": "اصبر على مرِّ الجفا من معلمٍ\nفإنَّ رسوبَ العلمِ في نفراتهِ",
+   "en": "Bear the bitterness of a teacher’s sternness, for knowledge settles in through those hard moments.",
+   "bn": "শিক্ষকের কঠোরতার তিক্ততা সহ্য করো, কারণ সেই কঠিন মুহূর্তগুলোতেই জ্ঞান মনে গেঁথে যায়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-hardships-then-clear",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "غَمَراتٌ ثُمَّ يَنْجَلِينَ",
+   "en": "Hard times come, and then they clear.",
+   "bn": "কঠিন সময় আসে, তারপর কেটেও যায়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "huxley-action",
+   "lang": "en",
+   "by": "Thomas Henry Huxley",
+   "text": "The great end of life is not knowledge but action.",
+   "ar": "الغاية الكبرى من الحياة ليست المعرفة بل العمل.",
+   "bn": "জীবনের বড় লক্ষ্য জ্ঞান নয়, কাজ।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-bookworm",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "পুঁথি-কাটা ওই পোকা\nমানুষকে জানে বোকা।\nবই কেন সে যে চিবিয়ে খায় না\nএই লাগে তার ধোঁকা॥",
+   "en": "The worm thinks it strange and foolish\nthat man does not eat his books.",
+   "ar": "تلك الدودة التي تقرض الكتب تظن الإنسان أحمق: يحيّرها أنه لا يمضغ الكتب ويأكلها.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "emerson-hope-bright",
+   "lang": "en",
+   "by": "Ralph Waldo Emerson",
+   "text": "No hope so bright but is the beginning of its own fulfilment.",
+   "ar": "ما من أملٍ مشرقٍ إلا وهو بداية تحقّقه.",
+   "bn": "এমন কোনো উজ্জ্বল আশা নেই, যা নিজেই তার পূরণের সূচনা নয়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-glowworm-stars",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "জোনাকি সে ধূলি খুঁজে সারা,\nজানে না আকাশে আছে তারা॥",
+   "en": "The glow worm while exploring the dust\nnever knows that the stars are in the sky.",
+   "ar": "اليراعة تُنهك نفسها في تفتيش التراب، ولا تعلم أن في السماء نجومًا.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "bn-proverb-i-will-do-it",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "মনে করি, করি করি, হয় হয় হয় না।",
+   "en": "I think, \"I'll do it, I'll do it\" - it is about to happen, about to happen, and never happens.",
+   "ar": "أقول في نفسي: سأفعل، سأفعل... ويكاد يحدث، ويكاد يحدث، ولا يحدث أبدًا.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "bacon-reading-maketh",
+   "lang": "en",
+   "by": "Francis Bacon",
+   "text": "Reading maketh a full man; conference a ready man; and writing an exact man.",
+   "ar": "القراءة تصنع إنسانًا ممتلئًا، والمحاورة تصنع إنسانًا حاضر البديهة، والكتابة تصنع إنسانًا دقيقًا.",
+   "bn": "পড়া মানুষকে পূর্ণ করে, আলোচনা তাকে তৎপর করে, আর লেখা তাকে নির্ভুল করে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "bn-proverb-thinker",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "ভাবিলে ভাবুক জনের কত উঠে ভাব।",
+   "en": "When a thoughtful person thinks, how many ideas arise!",
+   "ar": "حين يتأمل المفكّر، كم من الأفكار تولد!",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-butterfly-moments",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "প্রজাপতি সেতো বরষ না গণে,\nনিমেষ গণিয়া বাঁচে,\nসময় তাহার যথেষ্ট তাই আছে॥",
+   "en": "The butterfly does not count years\nbut moments\nand therefore has enough time.",
+   "ar": "الفراشة لا تَعُدّ السنين بل اللحظات، ولذلك لديها ما يكفي من الوقت.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "franklin-diligence",
+   "lang": "en",
+   "by": "Benjamin Franklin",
+   "text": "Diligence is the mother of Good-Luck.",
+   "ar": "الاجتهاد أمّ الحظ الحسن.",
+   "bn": "পরিশ্রমই সৌভাগ্যের জননী।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "bn-proverb-days-not-same",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "চির দিন সমান যায় না।",
+   "en": "Days are not the same forever.",
+   "ar": "لا تبقى الأيام على حال واحدة أبدًا.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "franklin-industry-sloth",
+   "lang": "en",
+   "by": "Benjamin Franklin",
+   "text": "All things are easy to Industry, / All things difficult to Sloth.",
+   "ar": "كل الأمور سهلة على المجتهد، وكل الأمور صعبة على الكسول.",
+   "bn": "পরিশ্রমীর কাছে সবকিছু সহজ, অলসের কাছে সবকিছু কঠিন।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-idleness-breeds-want",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "مِنَ العَجْزِ وَالتَّوَانِي نُتِجَتِ الفَاقَةُ",
+   "en": "From helplessness and putting things off, want is born.",
+   "bn": "অক্ষমতা আর ঢিলেমি থেকেই অভাবের জন্ম।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-kanika-pushed-by-myself",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "অদৃষ্টেরে শুধালেম, ‘চিরদিন পিছে\nঅমোঘ নিষ্ঠুর বলে কে মোরে ঠেলিছে।’\nসে কহিল, ‘ফিরে দেখো।’ দেখিলাম থামি,\nসম্মুখে ঠেলিছে মোরে পশ্চাতের আমি।",
+   "en": "\"Who drives me forward like fate?\"\n\"The Myself striding on my back.\"",
+   "ar": "سألتُ القدر: «من الذي يدفعني من الخلف دائمًا بقسوة لا ترحم؟» قال: «انظر خلفك». فتوقفتُ ونظرتُ، فإذا الذي يدفعني إلى الأمام هو أنا الماضي.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "pope-little-learning",
+   "lang": "en",
+   "by": "Alexander Pope",
+   "text": "A little Learning is a dang'rous Thing; / Drink deep, or taste not the Pierian Spring",
+   "ar": "القليل من العلم أمرٌ خطر؛ فاشرب من نبع المعرفة عميقًا، أو لا تذقه أصلًا.",
+   "bn": "অল্প বিদ্যা ভয়ংকর জিনিস; জ্ঞানের ঝরনা থেকে গভীরভাবে পান করো, নইলে একেবারেই চেখো না।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "james-forgetting",
+   "lang": "en",
+   "by": "William James",
+   "text": "In the practical use of our intellect, forgetting is as important a function as recollecting.",
+   "ar": "في الاستعمال العملي لعقولنا، النسيان وظيفة لا تقل أهمية عن التذكّر.",
+   "bn": "বুদ্ধির ব্যবহারিক প্রয়োগে ভুলে যাওয়াও মনে রাখার মতোই গুরুত্বপূর্ণ একটি কাজ।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-kanika-truth-and-dream",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "স্বপ্ন কহে, ‘আমি মুক্ত, নিয়মের পিছে\nনাহি চলি।’ সত্য কহে, ‘তাই তুমি মিছে।’\nস্বপ্ন কয়, ‘তুমি বদ্ধ অনন্ত শৃঙ্খলে।’\nসত্য কয়, ‘তাই মোরে সত্য সবে বলে।’",
+   "en": "Dream said: \"I am free; I do not follow rules.\" Truth said: \"That is why you are false.\" Dream said: \"You are bound in endless chains.\" Truth said: \"That is why all call me true.\"",
+   "ar": "قال الحلم: «أنا حرّ، لا أسير خلف القواعد». قالت الحقيقة: «ولذلك أنت وهم». قال الحلم: «وأنتِ مقيدة بسلاسل لا تنتهي». قالت الحقيقة: «ولذلك يسميني الجميع حقيقة».",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-new-dawn",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "অস্তরবির আলো-শতদল\nমুদিল অন্ধকারে।\nফুটিয়া উঠুক নবীন ভাষায়\nশ্রান্তিবিহীন নবীন আশায়\nনব উদয়ের পারে॥",
+   "en": "The hundred-petalled lotus of the setting sun's light has closed in the dark. Let it bloom again in a new language, with new and tireless hope, on the shore of a new rising.",
+   "ar": "انطوت زهرة نور الشمس الغاربة في الظلام؛ فلتتفتح بلغة جديدة وبأمل جديد لا يعرف التعب، على شاطئ شروق جديد.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-jasmine-bud-small",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "কুন্দকলি ক্ষুদ্র বলি নাই দুঃখ, নাই তার লাজ,\nপূর্ণতা অন্তরে তার অগোচরে করিছে বিরাজ।\nবসন্তের বাণীখানি আবরণে পড়িয়াছে বাঁধা,\nসুন্দর হাসিয়া বহে প্রকাশের সুন্দর এ বাধা॥",
+   "en": "Beauty strikes in the confinement of the bud,\nin the heart of a sweet incompleteness.",
+   "ar": "برعم الياسمين لا يحزن ولا يخجل لأنه صغير؛ فالكمال يسكن في داخله خفيًا. كلمة الربيع مربوطة داخل غلافه، والجميل يحمل مبتسمًا هذا القيد الجميل قبل أن يتفتح.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-fire-of-pain",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "দুঃখের আগুন কোন্‌ জ্যোতির্ম্ময় পথরেখা টানে\nবেদনার পরপার-পানে॥",
+   "en": "The fire of pain traces for my soul,\na luminous path across her sorrow.",
+   "ar": "نار الألم ترسم طريقًا مضيئًا إلى ما وراء الحزن.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-shafii-my-knowledge-with-me",
+   "lang": "ar",
+   "by": "Muhammad ibn Idris al-Shafiʿi",
+   "text": "علمي معي حيثما يممت ينفعني\nقلبي وعاء له لا بطن صندوق",
+   "en": "My knowledge goes with me wherever I go and serves me; my heart holds it, not the inside of a chest.",
+   "bn": "আমি যেখানেই যাই, আমার জ্ঞান আমার সঙ্গে থাকে ও কাজে লাগে; তা আমার অন্তরে রাখা, কোনো সিন্দুকে নয়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "darwin-one-hour",
+   "lang": "en",
+   "by": "Charles Darwin",
+   "text": "A man who dares to waste one hour of time has not discovered the value of life.",
+   "ar": "من يجرؤ على إضاعة ساعة واحدة من وقته لم يكتشف بعدُ قيمة الحياة.",
+   "bn": "যে মানুষ এক ঘণ্টা সময়ও নষ্ট করার সাহস করে, সে এখনও জীবনের মূল্য আবিষ্কার করেনি।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "little-strokes",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Little strokes fell great oaks.",
+   "ar": "الضربات الصغيرة تُسقط أشجار البلوط الكبيرة.",
+   "bn": "ছোট ছোট আঘাতে বড় ওক গাছও পড়ে যায়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "bacon-histories",
+   "lang": "en",
+   "by": "Francis Bacon",
+   "text": "Histories make men wise; poets witty; the mathematics subtile; natural philosophy deep; moral grave; logic and rhetoric able to contend.",
+   "ar": "التاريخ يجعل الناس حكماء، والشعر ظرفاء، والرياضيات دقيقين، والفلسفة الطبيعية عميقين، والأخلاق رصينين، والمنطق والبلاغة قادرين على المجادلة.",
+   "bn": "ইতিহাস মানুষকে প্রাজ্ঞ করে, কবিতা রসিক করে, গণিত সূক্ষ্ম করে, প্রকৃতিবিজ্ঞান গভীর করে, নীতিশাস্ত্র গম্ভীর করে, আর যুক্তি ও অলংকারশাস্ত্র তর্কে সক্ষম করে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-tired-hand-full",
+   "lang": "ar",
+   "by": "Egyptian proverb",
+   "text": "الإيدِ التَّعْبَانَةْ شبْعَانَةْ",
+   "en": "The tired hand is a well-fed hand.",
+   "bn": "পরিশ্রমী হাত কখনো খালি থাকে না।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "vidyasagar-do-not-postpone-practice",
+   "lang": "bn",
+   "by": "Ishwar Chandra Vidyasagar",
+   "text": "কল্য অভ্যাস করিব বলিয়া, রাখিয়া দিবে না। যাহা রাখিয়া দিবে, আর তাহা অভ্যাস করিতে পারিবে না।",
+   "en": "Do not put it aside saying you will practise it tomorrow. What you put aside, you will never manage to practise.",
+   "ar": "لا تؤجله قائلًا: سأراجعه غدًا. فما تؤجله لن تتمكن من مراجعته أبدًا.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-prov-experience-no-end",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "التَّجَارِبُ لَيْسَتْ لَهَا نِهَايةٌ، وَالمَرْءُ مِنْهَا فِي زِيَادَةٍ",
+   "en": "Experience has no end, and a person keeps growing from it.",
+   "bn": "অভিজ্ঞতার কোনো শেষ নেই, মানুষ তা থেকে বাড়তেই থাকে।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-beware-weariness",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "إياكَ وَالسَّآمَةَ في طَلَبِ الأمُورِ فَتَقْذِفُكَ الرِّجالُ خَلْفَ أعْقابِهَا",
+   "en": "Beware of growing weary in pursuing your aims, or others will leave you behind.",
+   "bn": "লক্ষ্যের পথে ক্লান্ত হয়ে হাল ছেড়ো না, নইলে অন্যরা তোমাকে পেছনে ফেলে যাবে।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "emerson-weed",
+   "lang": "en",
+   "by": "Ralph Waldo Emerson",
+   "text": "What is a weed? A plant whose virtues have yet to be discovered.",
+   "ar": "ما العشبة الضارة؟ نبتةٌ لم تُكتشف فضائلها بعد.",
+   "bn": "আগাছা কী? এমন এক গাছ, যার গুণ এখনও আবিষ্কার হয়নি।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "eliot-helping-world-forward",
+   "lang": "en",
+   "by": "George Eliot",
+   "text": "The blessed work of helping the world forward, happily does not wait to be done by perfect men.",
+   "ar": "العمل المبارك في دفع العالم إلى الأمام لا ينتظر، لحسن الحظ، أن يقوم به أناسٌ كاملون.",
+   "bn": "পৃথিবীকে এগিয়ে নেওয়ার মহৎ কাজটি, সৌভাগ্যক্রমে, নিখুঁত মানুষের জন্য অপেক্ষা করে না।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-knowledge-with-forbearance",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "مَا أُضيف شيءٌ إلَى شيء أحْسَنَ مِنْ عِلْمٍ إلى حِلْمٍ",
+   "en": "Nothing pairs better than knowledge joined to gentleness.",
+   "bn": "জ্ঞানের সঙ্গে সহনশীলতার চেয়ে সুন্দর জুটি আর নেই।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-mutanabbi-aim-for-stars",
+   "lang": "ar",
+   "by": "Abu al-Tayyib al-Mutanabbi",
+   "text": "إذا غامَرْتَ في شَرَفٍ مَرُومِ\nفَلا تَقنَعْ بما دونَ النّجومِ",
+   "en": "When you set out after a high goal, do not settle for anything below the stars.",
+   "bn": "যখন কোনো উঁচু লক্ষ্যের পেছনে ছোটো, তারার নিচের কিছুতে সন্তুষ্ট হয়ো না।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-evening-forgives",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "দিবসের অপরাধ সন্ধ্যা যদি ক্ষমা করে তবে\nতাহে তার শান্তিলাভ হবে॥",
+   "en": "Let the evening forgive the mistakes of the day\nand thus win peace for herself.",
+   "ar": "إذا غفر المساء أخطاء النهار، نال هو بذلك سلامه.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "thoreau-day-dawns",
+   "lang": "en",
+   "by": "Henry David Thoreau",
+   "text": "Only that day dawns to which we are awake. There is more day to dawn. The sun is but a morning star.",
+   "ar": "لا يطلع إلا النهار الذي نكون له يقظين. ما زال هناك نهار أكثر سيطلع. وما الشمس إلا نجمة صباح.",
+   "bn": "কেবল সেই দিনই ভোর হয়, যার জন্য আমরা জেগে থাকি। আরও অনেক দিন ভোর হওয়ার বাকি। সূর্য তো কেবল এক ভোরের তারা।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "johnson-curiosity",
+   "lang": "en",
+   "by": "Samuel Johnson",
+   "text": "Curiosity is one of the permanent and certain characteristics of a vigorous intellect.",
+   "ar": "الفضول من السمات الدائمة والأكيدة للعقل المتّقد.",
+   "bn": "কৌতূহল একটি সতেজ বুদ্ধির স্থায়ী ও নিশ্চিত বৈশিষ্ট্যগুলোর একটি।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "smiles-work-with-purpose",
+   "lang": "en",
+   "by": "Samuel Smiles",
+   "text": "We must be satisfied to work with a purpose, and wait the results with patience.",
+   "ar": "علينا أن نرضى بأن نعمل لغاية، وأن ننتظر النتائج بصبر.",
+   "bn": "আমাদের লক্ষ্য নিয়ে কাজ করেই সন্তুষ্ট থাকতে হবে, আর ধৈর্য ধরে ফলের অপেক্ষা করতে হবে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-kanika-small-truth-great-truth",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "ঘটিজল বলে, ‘ওগো মহাপারাবার,\nআমি স্বচ্ছ সমুজ্জ্বল, তুমি অন্ধকার।’\nক্ষুদ্র সত্য বলে, ‘মোর পরিষ্কার কথা—\nমহাসত্য, তোমার মহান্‌ নীরবতা।’",
+   "en": "The water in a vessel is sparkling; the water in the sea is dark.\nThe small truth has words that are clear; the great truth has great silence.",
+   "ar": "قال ماء الإبريق: «أيها المحيط العظيم، أنا صافٍ لامع وأنت مظلم». وقالت الحقيقة الصغيرة: «كلامي واضح؛ أما أنتِ أيتها الحقيقة الكبرى فصمتك عظيم».",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "precepts-teach",
+   "lang": "en",
+   "by": "English proverb",
+   "text": "Precepts teach, examples move.",
+   "ar": "النصائح تُعلّم، والقدوة تُحرّك.",
+   "bn": "উপদেশ শেখায়, দৃষ্টান্ত অনুপ্রাণিত করে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "bacon-weigh-consider",
+   "lang": "en",
+   "by": "Francis Bacon",
+   "text": "Read not to contradict and confute; nor to believe and take for granted; nor to find talk and discourse; but to weigh and consider.",
+   "ar": "لا تقرأ لتعارض وتفنّد، ولا لتصدّق وتسلّم، ولا لتجد ما تتحدث به، بل لتزن وتتأمل.",
+   "bn": "পড়ো না বিরোধিতা আর খণ্ডন করতে, না অন্ধভাবে বিশ্বাস করতে, না আলাপের বিষয় খুঁজতে; পড়ো ওজন করে ভেবে দেখতে।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-resolve-is-prudence",
+   "lang": "ar",
+   "by": "Arabic proverb",
+   "text": "العَزِيمَةُ حَزْمٌ، وَالاخْتِلاَطُ ضَعْفٌ",
+   "en": "Resolve is prudence; wavering is weakness.",
+   "bn": "দৃঢ় সংকল্পই বিচক্ষণতা, দোটানা দুর্বলতা।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "bn-proverb-bitter-then-sweet",
+   "lang": "bn",
+   "by": "Bengali proverb",
+   "text": "আগে তেতো শেষে মিটো।",
+   "en": "Bitter first, sweet at the end.",
+   "ar": "المرّ أولًا، والحلو في النهاية.",
+   "own": [
+    "en",
+    "ar"
+   ]
+  },
+  {
+   "id": "ar-shafii-learn-none-born-learned",
+   "lang": "ar",
+   "by": "Muhammad ibn Idris al-Shafiʿi",
+   "text": "تعلم فليس المرء يولد عالما\nوليس أخو علم كمن هو جاهل",
+   "en": "Learn, for no one is born learned; the one who knows is not like the one who does not.",
+   "bn": "শেখো, কারণ কেউ জ্ঞানী হয়ে জন্মায় না; যে জানে আর যে জানে না, তারা সমান নয়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "bacon-studies-delight",
+   "lang": "en",
+   "by": "Francis Bacon",
+   "text": "Studies serve for delight, for ornament, and for ability.",
+   "ar": "الدراسة تنفع للمتعة، وللزينة، وللمقدرة.",
+   "bn": "পড়াশোনা কাজে লাগে আনন্দের জন্য, সৌন্দর্যের জন্য, আর সামর্থ্যের জন্য।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-prov-patience-never-loses",
+   "lang": "ar",
+   "by": "Egyptian proverb",
+   "text": "طُولْةِ الْبَالْ مَاتْخَسَّرْشْ",
+   "en": "Patience never makes you lose.",
+   "bn": "ধৈর্য ধরলে কখনো ক্ষতি হয় না।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "tagore-lekhan-sun-new-lands",
+   "lang": "bn",
+   "by": "Rabindranath Tagore",
+   "text": "গগনে গগনে নব নব দেশে রবি\nনব প্রাতে জাগে নূতন জনম লভি॥",
+   "en": "The same sun is newly born in new lands\nin a ring of endless dawns.",
+   "ar": "في كل سماء وفي أرض بعد أرض، تستيقظ الشمس مع كل صباح جديد كأنها وُلدت من جديد.",
+   "own": [
+    "ar"
+   ]
+  },
+  {
+   "id": "carlyle-noble-work",
+   "lang": "en",
+   "by": "Thomas Carlyle",
+   "text": "Every noble work is at first 'impossible.'",
+   "ar": "كل عمل نبيل يبدو في أوله مستحيلًا.",
+   "bn": "প্রতিটি মহৎ কাজ শুরুতে অসম্ভব মনে হয়।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-mutanabbi-resolve-measure",
+   "lang": "ar",
+   "by": "Abu al-Tayyib al-Mutanabbi",
+   "text": "عَلى قَدْرِ أهْلِ العَزْم تأتي العَزائِمُ\nوَتأتي علَى قَدْرِ الكِرامِ المَكارمُ",
+   "en": "Great resolve comes in the measure of those who resolve, and noble deeds in the measure of the noble.",
+   "bn": "দৃঢ়প্রতিজ্ঞ মানুষের মাপেই আসে বড় সংকল্প, আর মহৎ মানুষের মাপেই আসে মহৎ কাজ।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-mutanabbi-great-souls-tire",
+   "lang": "ar",
+   "by": "Abu al-Tayyib al-Mutanabbi",
+   "text": "وإذا كانَتِ النّفُوسُ كِباراً\nتَعِبَتْ في مُرادِها الأجْسامُ",
+   "en": "When souls are great, the bodies tire in pursuit of what they want.",
+   "bn": "মন যখন বড় হয়, তার লক্ষ্য পূরণে শরীর ক্লান্ত হয়।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "ar-tughrai-love-of-ease",
+   "lang": "ar",
+   "by": "al-Tughraʿi",
+   "text": "حبُّ السلامةِ يُثْني همَّ صاحِبه\nعن المعالي ويُغرِي المرءَ بالكَسلِ",
+   "en": "Love of comfort turns a person’s ambition away from the heights and lures him into laziness.",
+   "bn": "আরামের মোহ মানুষের উচ্চাকাঙ্ক্ষা থেকে তাকে ফিরিয়ে আনে আর আলস্যের দিকে টানে।",
+   "own": [
+    "en",
+    "bn"
+   ]
+  },
+  {
+   "id": "emerson-good-reader",
+   "lang": "en",
+   "by": "Ralph Waldo Emerson",
+   "text": "’Tis the good reader that makes the good book; a good head cannot read amiss: in every book he finds passages which seem confidences or asides hidden from all else and unmistakably meant for his ear.",
+   "ar": "القارئ الجيد هو الذي يصنع الكتاب الجيد؛ فالعقل الجيد لا يُخطئ القراءة: ففي كل كتاب يجد مقاطع كأنها أسرار خُفيت عن الجميع وقُصد بها سمعه هو بلا شك.",
+   "bn": "ভালো পাঠকই ভালো বই তৈরি করে; ভালো মাথা ভুল পড়ে না: প্রতিটি বইয়ে সে এমন অংশ খুঁজে পায় যা যেন সবার কাছ থেকে লুকানো, নিঃসন্দেহে শুধু তারই কানে বলা গোপন কথা।",
+   "own": [
+    "ar",
+    "bn"
+   ]
+  }
+ ]
+}

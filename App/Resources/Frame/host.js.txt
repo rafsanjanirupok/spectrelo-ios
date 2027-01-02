@@ -1,0 +1,32 @@
+// Our side of the frame, as BookFrame.tsx is on the website. It runs in a world of its own in the top page: the book's
+// program is two frames further in, has no origin, and cannot see this script or the way to the app.
+let port = null, shared = null, count = 0
+const tellApp = (m) => window.webkit.messageHandlers.book.postMessage(m)
+
+function begin(css, js, files, texts, player, label) {
+  const ours = FONTS.map(([family, weight, name, range]) => (texts[name] ? face(family, weight, texts[name], range) : '')).join('')
+  shared = { css: [ours + bookFonts(files, css), ...css], js, files }
+  const frame = document.createElement('iframe'), channel = new MessageChannel()
+  frame.setAttribute('sandbox', SANDBOX) // before it has content, and never with allow-same-origin
+  frame.setAttribute('referrerpolicy', 'no-referrer')
+  frame.title = label
+  frame.srcdoc = START_PAGE
+  let sent = false
+  addEventListener('message', (e) => {
+    if (sent || e.source !== frame.contentWindow || e.data !== 'book:waiting') return
+    sent = true
+    frame.contentWindow.postMessage({ page: bookPage(shared, player) }, '*', [channel.port2])
+  })
+  channel.port1.onmessage = (e) => {
+    const m = heard(e.data, count)
+    if (m) tellApp(m)
+  }
+  port = channel.port1
+  document.body.replaceChildren(frame)
+}
+function show(css, slides, at, all, scores) {
+  const ready = chapterFor(shared, { css, slides })
+  count = ready.slides.length
+  port.postMessage({ do: 'chapter', ...ready, at, all, scores })
+}
+const say = (m) => port && port.postMessage(m)

@@ -1,0 +1,80 @@
+
+const SANDBOX = 'allow-scripts'
+const POLICY = "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; font-src data: blob:; media-src data: blob:; connect-src 'none'; frame-src 'none'; worker-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'"
+const policy = `<meta http-equiv="Content-Security-Policy" content="${POLICY}">`
+const START = `addEventListener('message', function first(e) {
+  if (e.source !== parent || !e.ports[0]) return
+  removeEventListener('message', first)
+  // An Android WebView from before 2020 shows the app's own bridge to every frame: the book must not start there.
+  if ('androidBridge' in window) return e.ports[0].postMessage({ is: 'unsafe' })
+  Object.defineProperty(window, '__book', { value: { port: e.ports[0] }, configurable: true })
+  document.open()
+  document.write(e.data.page)
+  document.close()
+})
+parent.postMessage('book:waiting', '*')`
+const attr = (s        ) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
+const INNER = `<!doctype html><html><head><meta charset="utf-8">${policy}<script>${START}</script></head><body></body></html>`
+const START_PAGE = `<!doctype html><html><head><meta charset="utf-8">${policy}<style>html,body,iframe{margin:0;border:0;padding:0;width:100%;height:100%;display:block;overflow:hidden}</style><script>
+addEventListener('message', function (e) {
+  var book = document.querySelector('iframe').contentWindow
+  if (e.source === book && e.data === 'book:waiting') parent.postMessage('book:waiting', '*')
+  else if (e.source === parent && e.ports[0]) book.postMessage(e.data, '*', [e.ports[0]])
+})
+</script></head><body><iframe sandbox="${SANDBOX}" srcdoc="${attr(INNER)}"></iframe></body></html>`
+const inScript = (s        ) => s.replace(/<\/(script)/gi, '<\\/$1').replace(/<!--/g, '<\\!--')
+const inStyle = (s        ) => s.replace(/<\/(style)/gi, '<\\/$1')
+function withFiles(text        , files       ) {
+  const names = Object.keys(files).sort((a, b) => b.length - a.length)
+  if (!names.length) return text
+  const any = new RegExp(`(["'(=]\\s*)(?:\\./|(?:\\.\\./)+)?(${names.map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})(?=["')\\s>?#])`, 'g')
+  return text.replace(any, (_, before        , name        ) => before + files[name])
+}
+const OURS = `html,body{margin:0;height:100%;overflow:hidden;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+#book{display:flex;flex-direction:column;height:100%}
+#book-stage{flex:1;min-height:0;overflow:auto;display:grid;place-items:safe center;overscroll-behavior:contain}
+#book-page{position:relative;overflow:hidden;background:#fff}
+#book-page .body{position:absolute;left:0;top:0;box-sizing:border-box;width:1920px;height:1080px;transform-origin:0 0;overflow:hidden}
+#book-page .body.fl{overflow:hidden auto}
+#book-page .fl section>.ip+div[style*="absolute"]{position:relative!important;left:0!important;top:0!important;margin:26px auto 0;zoom:var(--pic)}
+#book-page .land section:has(>.ip+div[style*="absolute"]){display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 40px;align-content:start}
+#book-page .land section:has(>.ip+div[style*="absolute"])>:not(.ip,.ip+div){grid-column:1/3;justify-self:start}
+#book-page .fragment:not(.visible){visibility:hidden}
+#book-page .fl:not(.land) .board{width:auto!important;height:var(--tall)!important}
+#book-page .fl:not(.land) .bh{width:calc(100%*var(--q))!important;height:calc(100%*var(--q))!important;transform:scale(calc(1/var(--q)))!important;transform-origin:0 0}
+#book-say{flex:none;box-sizing:border-box;margin:0;padding:10px 16px;font:500 16px/1.5 'Hind Siliguri','STIX Two Math',system-ui,sans-serif;color:#fff;background:#26263a;max-height:34%;overflow:auto;text-align:start}
+#book-say[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){#book-page *{transition-duration:1ms!important;animation-duration:1ms!important;animation-iteration-count:1!important}}
+@media print{html{display:none!important}}`
+function bookPage(shared        , player        , lang = 'bn') {
+  const css = shared.css.map((c) => `<style>${inStyle(withFiles(c, shared.files))}</style>`).join('')
+  const js = shared.js.map((c) => `<script>${inScript(withFiles(c, shared.files))}</script>`).join('')
+  return `<!doctype html><html lang="${attr(lang)}"><head><meta charset="utf-8">${policy}<meta name="viewport" content="width=device-width, initial-scale=1">${css}<style id="book-chapter"></style><style>${OURS}</style><script>${inScript(player)}</script></head><body><div id="book"><div id="book-stage"><div id="book-page"></div></div><div id="book-say" lang="bn" hidden></div></div>${js}</body></html>`
+}
+const chapterFor = (shared        , c         )          => {
+  const files = { ...shared.files, ...c.files }
+  return { css: withFiles(c.css, files), slides: c.slides.map((s) => withFiles(s, files)) }
+}
+function heard(data         , slides        )               {
+  if (!data || typeof data !== 'object') return null
+  const m = data
+  switch (m.is) {
+    case 'ready': return { is: 'ready' }
+    case 'unsafe': return { is: 'unsafe' }
+    case 'slide': return typeof m.slide === 'number' && Number.isInteger(m.slide) && m.slide >= 1 && m.slide <= slides ? { is: 'slide', slide: m.slide } : null
+    case 'edge': return m.way === 1 || m.way === -1 ? { is: 'edge', way: m.way } : null
+    case 'done': return typeof m.quiz === 'string' && /^[\w-]{1,64}$/.test(m.quiz) && typeof m.best === 'number' && Number.isFinite(m.best) && Math.abs(m.best) < 1e6 ? { is: 'done', quiz: m.quiz, best: m.best } : null
+    default: return null
+  }
+}
+const BANGLA = 'U+0951-0952,U+0964-0965,U+0980-09FE,U+1CD0-1CF7,U+200C-200D,U+20B9,U+25CC,U+A8F1'
+const FONTS                                                                  = [
+  ['Anek Bangla', '100 800', 'anek-bangla-latin-wght-normal.woff2'], ['Anek Bangla', '100 800', 'anek-bangla-bengali-wght-normal.woff2', BANGLA],
+  ['Hind Siliguri', '500', 'hind-siliguri-latin-500-normal.woff2'], ['Hind Siliguri', '500', 'hind-siliguri-bengali-500-normal.woff2', BANGLA],
+  ['Hind Siliguri', '600', 'hind-siliguri-latin-600-normal.woff2'], ['Hind Siliguri', '600', 'hind-siliguri-bengali-600-normal.woff2', BANGLA],
+  ['Hind Siliguri', '700', 'hind-siliguri-latin-700-normal.woff2'], ['Hind Siliguri', '700', 'hind-siliguri-bengali-700-normal.woff2', BANGLA],
+  ['STIX Two Math', '400', 'stix-two-math-latin-400-normal.woff2'],
+]
+const face = (family        , weight        , data        , range         ) => `@font-face{font-family:'${family}';font-weight:${weight};src:url("${data}") format("woff2")${range ? `;unicode-range:${range}` : ''}}`
+const bookFonts = (files                        , css          ) =>
+  Object.entries(files).filter(([name]) => name.endsWith('.woff2') && !css.some((c) => c.includes(name))).map(([name, data]) => face(name.slice(0, -6).replace(/([a-z])(?=[A-Z])|([A-Z])(?=[A-Z][a-z])/g, '$& '), '100 900', data)).join('')

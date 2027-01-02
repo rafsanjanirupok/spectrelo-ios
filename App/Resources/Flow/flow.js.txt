@@ -1,0 +1,130 @@
+// The app's side of an EPUB. It runs in a world of its own, over epub.js, the engine the website reads EPUBs with: a
+// place, a mark and a percentage are the same in both. The book's own programs never run.
+const say = (m) => webkit.messageHandlers.flow.postMessage(m)
+const tidy = (s) => (s || '').replace(/\s+/g, ' ').trim()
+let parts = [], book, view, here, drawn = new Map(), kept = [], counted = false, round = 0, hitAt = 0
+
+function take(text) {
+  const raw = atob(text), b = new Uint8Array(raw.length)
+  for (let i = 0; i < raw.length; i++) b[i] = raw.charCodeAt(i)
+  parts.push(b)
+}
+
+async function begin(o) {
+  while (!innerWidth || !innerHeight) await new Promise((r) => setTimeout(r, 50))
+  const bytes = await new Blob(parts).arrayBuffer()
+  parts = []
+  book = ePub()
+  await book.open(bytes, 'binary')
+  await book.opened
+  view = book.renderTo('page', { width: '100%', height: '100%', spread: 'none', allowScriptedContent: true })
+  // Letters take the page's colour whatever the book says, or a dark page would hide them.
+  view.themes.default({ 'p,div,span,li,td,th,dt,dd,h1,h2,h3,h4,h5,h6,blockquote,section,article,figcaption,em,strong,i,b,a,cite': { color: 'inherit !important', 'background-color': 'transparent !important' }, 'img,svg,video': { 'max-width': '100% !important' } })
+  look(o)
+  view.hooks.content.register((c) => {
+    c.document.addEventListener('selectionchange', () => { const s = c.window.getSelection(); if (!s || s.isCollapsed) say({ k: 'none' }) })
+    c.document.addEventListener('click', (e) => {
+      const a = e.target.closest && e.target.closest('a[href]')
+      if (!a) return
+      const to = a.getAttribute('href')
+      if (/^[a-z][a-z0-9+.-]*:/i.test(to)) { e.preventDefault(); e.stopPropagation(); say({ k: 'out', to }) } else say({ k: 'link' })
+    }, true)
+    measure(c)
+  })
+  view.on('relocated', at)
+  view.on('selected', (cfi, c) => { const words = tidy(c.window.getSelection().toString()); say(words ? { k: 'picked', cfi, words: words.slice(0, 5000) } : { k: 'none' }) })
+  view.on('click', tapped)
+  let start = o.href || o.cfi || undefined
+  if (o.href && o.words) start = (await find(o.href, o.words)) || start
+  // A place that is not in this book any more opens its beginning.
+  await view.display(start).catch(() => view.display())
+  const nav = await book.loaded.navigation, contents = []
+  const add = (items, depth) => items.forEach((i) => {
+    const s = book.spine.get(i.href.split('#')[0])
+    contents.push({ title: tidy(i.label), href: i.href, depth, section: s ? s.index : -1 })
+    add(i.subitems || [], depth + 1)
+  })
+  add(nav.toc, 0)
+  say({ k: 'open', contents, rtl: view.settings.direction === 'rtl', sections: book.spine.spineItems.map((s) => s.href) })
+  at()
+  book.locations.generate(1600).then(() => { counted = true; at() }, () => {})
+}
+
+/** Where one is. The part read is told once the whole book was measured: before that nobody knows it. */
+function at(l) {
+  l = l && l.start ? l : view.currentLocation()
+  if (!l || !l.start || !l.start.cfi) return
+  here = l.start.cfi
+  const c = new ePub.CFI(), inside = (cfi) => { try { return c.compare(cfi, l.start.cfi) >= 0 && c.compare(cfi, l.end.cfi) <= 0 } catch { return false } }
+  say({ k: 'at', cfi: here, section: l.start.index, part: l.atEnd ? 1 : counted ? book.locations.percentageFromCfi(here) : -1, first: !!l.atStart, last: !!l.atEnd, kept: kept.filter((k) => inside(k.cfi)).map((k) => k.id) })
+}
+
+function tapped(e) {
+  const w = e.view, s = w && w.getSelection()
+  if (!w || (s && !s.isCollapsed) || (e.target.closest && e.target.closest('a[href]'))) return
+  const x = (w.frameElement.getBoundingClientRect().left + e.clientX) / innerWidth
+  setTimeout(() => { if (Date.now() - hitAt > 300) say({ k: 'tap', x }) }, 20) // a mark that was touched says so itself
+}
+
+function look(o) {
+  document.body.style.background = o.paper
+  view.themes.override('background', o.paper)
+  view.themes.override('color', o.ink)
+  view.themes.fontSize(o.size + '%')
+  view.themes.override('line-height', String(o.line))
+  measure()
+  if (here) view.display(here)
+}
+
+/** epub.js counts a chapter's pages before the chosen letters are in it; without a second count its last pages are skipped. */
+function measure(c) { if (view.manager) view.manager.views.all().forEach((v) => { if (v.contents && (!c || v.contents === c)) v.expand() }) }
+
+async function turn(by) { await (by > 0 ? view.next() : view.prev()) }
+async function go(to) { await view.display(to).catch(() => {}) }
+async function goPart(p) { if (counted) await go(book.locations.cfiFromPercentage(p)) }
+function drop() { view.getContents().forEach((c) => c.window.getSelection().removeAllRanges()) }
+function words() { return view.getContents().map((c) => c.document.body.innerText).join('\n') }
+
+/** `list`: words with a colour. `marks`: kept places. */
+function draw(list, marks) {
+  const want = new Map(list.map((m) => [m.cfi, m]))
+  for (const [cfi, m] of [...drawn]) {
+    const w = want.get(cfi)
+    if (w && w.colour === m.colour && w.id === m.id) continue
+    try { view.annotations.remove(cfi, 'highlight') } catch {}
+    drawn.delete(cfi)
+  }
+  for (const [cfi, m] of want) {
+    if (drawn.has(cfi)) continue
+    try {
+      view.annotations.highlight(cfi, {}, (e) => { if (e && e.type === 'click') { hitAt = Date.now(); say({ k: 'mark', id: m.id }) } }, 'mark', { fill: m.colour, 'fill-opacity': '0.38', 'mix-blend-mode': 'normal' })
+      drawn.set(cfi, m)
+    } catch {} // a place this copy of the book does not have
+  }
+  kept = marks
+  at()
+}
+
+/** One chapter's own copy, to look through without touching the page that is shown. */
+async function copy(s) {
+  const doc = await book.load(s.url)
+  return Object.assign(Object.create(Object.getPrototypeOf(s)), s, { document: doc, contents: doc.documentElement })
+}
+async function find(href, q) {
+  const s = book.spine.get(href.split('#')[0])
+  if (!s) return null
+  try {
+    const c = await copy(s), all = tidy(q)
+    for (const n of [80, 40, 20]) { const f = c.find(all.slice(0, n)); if (f.length) return f[0].cfi }
+  } catch {}
+  return null
+}
+async function search(q) {
+  const me = ++round, out = []
+  for (const s of book.spine.spineItems) {
+    if (me !== round) return []
+    try { for (const f of (await copy(s)).find(q)) out.push({ cfi: f.cfi, words: tidy(f.excerpt), section: s.index }) } catch {}
+    if (out.length >= 100) break
+  }
+  return out.slice(0, 100)
+}

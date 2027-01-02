@@ -1,0 +1,145 @@
+// The website's own formula engine (KaTeX) decides what a formula looks like; this only turns its boxes into a flat list of
+// letters, lines and shapes, so the app can draw them without a web page. It follows the engine's own style sheet.
+// Lengths are in ems of the text around the formula: x to the right, y downwards from the line the letters stand on.
+var formula = (function () {
+  var SIZE = [0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.2, 1.44, 1.728, 2.074, 2.488]
+  // As in the style sheet, in its order: family, bold, slanted. A dash leaves what the box around it set.
+  var FACE = [['textbf', '-', 1, '-'], ['textit', '-', '-', 1], ['textrm', 'Main', '-', '-'], ['textsf', 'SansSerif', '-', '-'], ['texttt', 'Typewriter', '-', '-'], ['mathnormal', 'Math', '-', 1], ['mathit', 'Main', '-', 1], ['mathrm', '-', '-', 0],
+    ['mathbf', 'Main', 1, '-'], ['boldsymbol', 'Math', 1, 1], ['amsrm', 'AMS', '-', '-'], ['mathbb', 'AMS', '-', '-'], ['textbb', 'AMS', '-', '-'], ['mathcal', 'Caligraphic', '-', '-'], ['mathfrak', 'Fraktur', '-', '-'], ['textfrak', 'Fraktur', '-', '-'],
+    ['mathboldfrak', 'Fraktur', 1, '-'], ['textboldfrak', 'Fraktur', 1, '-'], ['mathtt', 'Typewriter', '-', '-'], ['mathscr', 'Script', '-', '-'], ['textscr', 'Script', '-', '-'], ['mathsf', 'SansSerif', '-', '-'], ['textsf', 'SansSerif', '-', '-'],
+    ['mathboldsf', 'SansSerif', 1, '-'], ['textboldsf', 'SansSerif', 1, '-'], ['mathsfit', 'SansSerif', '-', 1], ['mathitsf', 'SansSerif', '-', 1], ['textitsf', 'SansSerif', '-', 1], ['mainrm', 'Main', '-', 0]]
+  var ALIGN = { mfrac: 0.5, 'op-limits': 0.5, 'katex-accent': 0.5, 'x-arrow': 0.5, mover: 0.5, munder: 0.5, 'col-align-c': 0.5, msupsub: 0, 'svg-align': 0, 'col-align-l': 0, 'col-align-r': 1 }
+  var PART = { 'halfarrow-left': [0, 0.502], 'halfarrow-right': [0.498, 0.502], 'brace-left': [0, 0.251], 'brace-center': [0.25, 0.5], 'brace-right': [0.749, 0.251] }
+  var PAD = { 'x-arrow-pad': [0.5, 0.5], 'cd-arrow-pad': [0.27778, 0.55556], boxpad: [0.3, 0.3], 'cancel-pad': [0.2, 0.2] }
+  var RULE = { 'frac-line': 1, 'overline-line': 1, 'underline-line': 1, 'katex-hline': 1, 'katex-hdashline': 1 }
+  var NOT = ['fcolorbox', 'katex-sout', 'angl', 'reflectbox', 'eqn-num', 'mml-eqn-num', 'mtr-glue', 'cd-vert-arrow', 'cd-label-left', 'cd-label-right', 'cancel-lap', 'katex-tag', 'textbb']
+  var NULL = 0.12, READ = module.exports, widths = {}
+  function em(v) { return v ? parseFloat(v) || 0 : 0 }
+  function has(n, c) { return n.classes && n.classes.indexOf(c) >= 0 }
+  function shift(items, x, y) { if (x || y) for (var i = 0; i < items.length; i++) { items[i].x += x; items[i].y += y } return items }
+  function face(node, was) {
+    var f = was, c = node.classes || []
+    for (var i = 0; i < FACE.length; i++) if (c.indexOf(FACE[i][0]) >= 0) { var r = FACE[i]; f = { family: r[1] === '-' ? f.family : r[1], bold: r[2] === '-' ? f.bold : r[2], slant: r[3] === '-' ? f.slant : r[3] } }
+    var big = c.indexOf('delimsizing') >= 0 ? c.filter(function (x) { return /^size[1-4]$/.test(x) })[0] : c.indexOf('small-op') >= 0 ? 'size1' : c.indexOf('large-op') >= 0 ? 'size2' : c.indexOf('delim-size1') >= 0 ? 'size1' : c.indexOf('delim-size4') >= 0 ? 'size4' : null
+    return big ? { family: 'S' + big.slice(1), bold: f.bold, slant: f.slant } : f
+  }
+  function name(f) {
+    var kind = (f.bold ? 'Bold' : '') + (f.slant ? 'Italic' : '')
+    var had = { Main: ['Bold', 'Italic', 'BoldItalic'], Math: ['Italic', 'BoldItalic'], SansSerif: ['Bold', 'Italic'], Caligraphic: ['Bold'], Fraktur: ['Bold'] }[f.family] || []
+    if (had.indexOf(kind) < 0) kind = f.family === 'Math' ? 'Italic' : 'Regular'
+    return f.family + '-' + kind
+  }
+  /** A box: how wide it is, what is in it, and whether it wants all the width there is (`full`). */
+  function box(node, at) {
+    var style = node.style || {}, c = node.classes || []
+    if (c.indexOf('katex-strut') >= 0 || c.indexOf('pstrut') >= 0 || c.indexOf('katex-fix') >= 0) return { w: 0, items: [], full: false }
+    for (var k = 0; k < NOT.length; k++) if (c.indexOf(NOT[k]) >= 0) throw new Error('no drawing for ' + NOT[k])
+    var size = at.size, from = 0, to = 0
+    for (k = 0; k < c.length; k++) { if (c[k].indexOf('reset-size') === 0) from = +c[k].slice(10); else if (/^size\d+$/.test(c[k])) to = +c[k].slice(4) }
+    if (from && to) size = size * SIZE[to - 1] / SIZE[from - 1]
+    var align = at.align
+    for (k = 0; k < c.length; k++) if (c[k] in ALIGN) align = ALIGN[c[k]]
+    var color = style.color || at.color, me = { size: size, font: face(node, at.font), align: align, color: color }, got
+    if (node.text !== undefined) got = letters(node, me)
+    else if (c.indexOf('vlist-t') >= 0) got = stack(node, me)
+    else if (hasRule(c)) got = { w: 0, full: true, items: [{ k: 'r', x: 0, y: -em(style.borderBottomWidth) * size, w: 0, h: em(style.borderBottomWidth) * size, fill: 1, c: color }] }
+    else if (c.indexOf('fbox') >= 0) { var tall = em(style.height) * size; got = { w: 0, full: true, items: [{ k: 'b', x: 0, y: -tall, w: 0, h: tall, fill: 1, c: color }] } }
+    else if (c.indexOf('vertical-separator') >= 0) { var t = em(style.borderRightWidth) * size, h = em(style.height) * size; got = { w: t, full: false, items: [{ k: 'r', x: 0, y: -h, w: t, h: h, c: color }] } }
+    else if (c.indexOf('katex-rule') >= 0) { var rw = em(style.borderRightWidth) * size, rh = em(style.borderTopWidth) * size; got = { w: rw, full: false, items: [{ k: 'r', x: 0, y: -rh - em(style.bottom) * size, w: rw, h: rh, c: color }] } }
+    else got = row(node, me)
+    // The box's own measures, in its own size.
+    if (style.width) { var w = em(style.width) * size; got.items.forEach(function (i) { if (i.fill) { i.w = w * i.fill; i.x += w * (i.part || 0); i.fill = 0 } }); got = { w: w, items: got.items, full: false } }
+    if (c.indexOf('nulldelimiter') >= 0) got.w = NULL * size
+    if (style.minWidth) got.w = Math.max(got.w, em(style.minWidth) * size)
+    var pad = em(style.paddingLeft) * size, end = 0
+    for (k = 0; k < c.length; k++) if (PAD[c[k]]) { pad += PAD[c[k]][0] * size; end += PAD[c[k]][1] * size }
+    if (pad) shift(got.items, pad, 0)
+    got.w += pad + end
+    if (c.indexOf('llap') >= 0) { shift(got.items, -got.w, 0); got.w = 0 }
+    else if (c.indexOf('clap') >= 0) { shift(got.items, -got.w / 2, 0); got.w = 0 }
+    else if (c.indexOf('rlap') >= 0 || c.indexOf('katex-thinbox') >= 0) got.w = 0
+    else if (c.indexOf('accent-body') >= 0 && c.indexOf('accent-full') < 0) got.w = 0
+    if (c.indexOf('katex-root') >= 0) { shift(got.items, 5 / 18 * size, 0); got.w -= 5 / 18 * size }
+    var left = em(style.marginLeft) * size, right = em(style.marginRight) * size, both = /^0\s+(-?[\d.]+)em$/.exec(style.margin || '')
+    if (both) left = right = +both[1] * size
+    shift(got.items, left + em(style.left) * size, em(style.top) * size - (style.verticalAlign ? em(style.verticalAlign) * size : 0))
+    return { w: left + got.w + right, items: got.items, full: got.full }
+  }
+  function hasRule(c) { for (var i = 0; i < c.length; i++) if (RULE[c[i]]) return true; return false }
+  function letters(node, at) {
+    var t = node.text, f = name(at.font), own = has(node, 'brahmic_fallback') || has(node, 'cjk_fallback') || has(node, 'hangul_fallback'), w = node.width
+    if (t === '' || t === '\u200b') return { w: 0, items: [], full: false }
+    // Letters the engine has joined ("12") keep the width of one: the font knows the whole.
+    if (t === '\u00a0' || t === ' ') w = w || 0.25
+    else if (own || !w || t.length > 1) w = widths[f + own + t] || (widths[f + own + t] = measure(t, own ? '' : f))
+    return { w: (w + Math.max(0, node.italic || 0)) * at.size, full: false, items: t.trim() && at.color !== 'transparent' ? [{ k: 'g', x: 0, y: 0, t: t, f: own ? '' : f, s: at.size, c: at.color }] : [] }
+  }
+  function row(node, at) {
+    var x = 0, items = [], full = false, kids = node.children || [], h = em((node.style || {}).height) * at.size, part = [0, 1], c = node.classes || []
+    for (var k = 0; k < c.length; k++) if (PART[c[k]]) part = PART[c[k]]
+    for (var i = 0; i < kids.length; i++) {
+      var n = kids[i], a = n.attributes
+      if (a && (a.viewBox || a.preserveAspectRatio !== undefined || !n.classes)) {
+        var own = /width:\s*([\d.]+)em/.exec(a.style || ''), v = (a.viewBox || '').split(' ').map(Number)
+        if (v.length !== 4) throw new Error('no drawing for a shape without a box')
+        full = full || !own
+        n.children.forEach(function (p) {
+          var d = / d="([^"]*)"/.exec(p.toMarkup())
+          if (!d) throw new Error('no drawing for a line')
+          items.push({ k: 'p', x: 0, y: -h, w: own ? +own[1] * at.size : 0, h: h, fill: own ? 0 : part[1], part: own ? 0 : part[0], d: d[1], v: v, a: a.preserveAspectRatio || 'xMidYMid', c: at.color })
+        })
+      } else {
+        var b = box(n, at)
+        items = items.concat(shift(b.items, x, 0)); x += b.w; full = full || b.full
+      }
+    }
+    return { w: x, items: items, full: full }
+  }
+  /** Boxes on top of each other. Each stands on a strut as high as the tallest, moved by its `top`. */
+  function stack(node, at) {
+    var list = node.children[0].children[0].children, made = [], width = 0
+    for (var i = 0; i < list.length; i++) {
+      var wrap = list[i], s = wrap.style || {}, strut = 0, inside = 0, items = [], full = false, me = at
+      if (!wrap.children) continue
+      for (var c = 0; c < (wrap.classes || []).length; c++) if (wrap.classes[c] in ALIGN) me = { size: at.size, font: at.font, color: at.color, align: ALIGN[wrap.classes[c]] }
+      for (var j = 0; j < wrap.children.length; j++) {
+        var kid = wrap.children[j]
+        if (has(kid, 'pstrut')) { strut = em(kid.style.height) * at.size; continue }
+        var b = box(kid, me); items = items.concat(shift(b.items, inside, 0)); inside += b.w; full = full || b.full
+      }
+      var l = em(s.marginLeft) * at.size, r = em(s.marginRight) * at.size, pad = 0
+      made.push({ items: items, w: inside, l: l, r: r, y: em(s.top) * at.size + strut, full: full, align: me.align }); width = Math.max(width, l + inside + r + pad)
+    }
+    var all = []
+    made.forEach(function (m) {
+      var room = width - m.l - m.r, x = m.l
+      if (m.full) m.items.forEach(function (i) { if (i.fill) { i.x += room * (i.part || 0); i.w = room * i.fill; i.fill = 0 } })
+      else x += (room - m.w) * m.align
+      all = all.concat(shift(m.items, x, m.y))
+    })
+    return { w: width, items: all, full: false }
+  }
+  function round(n) { return Math.round(n * 1e4) / 1e4 }
+  function out(i) {
+    var c = i.c && i.c !== 'transparent' ? String(i.c) : ''
+    if (i.k === 'g') return { k: 'g', x: round(i.x), y: round(i.y), s: round(i.s), t: i.t, f: i.f, c: c }
+    if (i.k !== 'p') return { k: i.k, x: round(i.x), y: round(i.y), w: round(i.w), h: i.h, c: c }
+    // A shape in its own units, fitted as a browser fits it, and cut at its box.
+    var sx = i.w / i.v[2], sy = i.h / i.v[3], a = i.a, x = i.x, y = i.y
+    if (a !== 'none') { sx = sy = / slice/.test(a) ? Math.max(sx, sy) : Math.min(sx, sy); var rx = i.w - i.v[2] * sx, ry = i.h - i.v[3] * sy; x += /xMax/.test(a) ? rx : /xMid/.test(a) ? rx / 2 : 0; y += /YMax/.test(a) ? ry : /YMid/.test(a) ? ry / 2 : 0 }
+    return { k: 'p', d: i.d, x: x - i.v[0] * sx, y: y - i.v[1] * sy, sx: sx, sy: sy, cx: round(i.x), cy: round(i.y), w: round(i.w), h: round(i.h), c: c }
+  }
+  /** The parts of a formula a line may break between, as on the website. `words`: how it is read aloud. */
+  return function (tex, large) {
+    var tree = katex.__renderToHTMLTree(tex, { displayMode: !!large, trust: false, throwOnError: true, strict: 'ignore', macros: { '\\cosec': '\\operatorname{cosec}', '\\textdollar': '\\$' } }), words = ''
+    try { words = READ(tex, { macros: { '\\cosec': '\\operatorname{cosec}', '\\textdollar': '\\$' }, strict: 'ignore' }) } catch (e) {}
+    var parts = []
+    tree.children.forEach(function find(n) {
+      if (has(n, 'katex-html') || has(n, 'katex')) return n.children.forEach(find)
+      if (has(n, 'katex-newline')) return
+      var b = box(n, { size: 1, font: { family: 'Main', bold: 0, slant: 0 }, align: 0, color: '' })
+      parts.push({ w: round(b.w), h: round(n.height), d: round(n.depth), i: b.items.filter(function (i) { return i.c !== 'transparent' }).map(out) })
+    })
+    return JSON.stringify({ words: words, parts: parts })
+  }
+})()

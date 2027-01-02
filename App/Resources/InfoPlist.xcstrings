@@ -1,0 +1,75 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSCameraUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لتصوير صفحات ملاحظاتك وإجاباتك، ولظهورك في الدرس المباشر عندما تشغّلها."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনার নোট ও উত্তরের পাতার ছবি তোলার জন্য, আর লাইভ ক্লাসে আপনি চালু করলে আপনাকে দেখানোর জন্য।"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To photograph pages of your notes and answers, and to be seen in a live class when you switch it on."
+          }
+        }
+      }
+    },
+    "NSMicrophoneUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لتسجيل محاضرة أو ملاحظة صوتية لصفك أو إجابتك في تدريب الامتحان الشفهي، وللتحدث في الدرس المباشر، عندما تطلب ذلك."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনি চাইলে লেকচার, ক্লাসের জন্য ভয়েস নোট বা ভাইভা অনুশীলনে আপনার উত্তর রেকর্ড করার জন্য এবং লাইভ ক্লাসে কথা বলার জন্য।"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To record a lecture, a voice note for your class, or your answer in oral exam practice, and to speak in a live class, when you ask for it."
+          }
+        }
+      }
+    },
+    "NSSpeechRecognitionUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لتحويل إجابتك المسجّلة إلى كلمات على هذا الهاتف عندما تطلب ذلك."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনি চাইলে আপনার রেকর্ড করা উত্তর এই ফোনেই লেখায় রূপান্তর করার জন্য।"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To turn your recorded answer into words on this phone when you ask for it."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

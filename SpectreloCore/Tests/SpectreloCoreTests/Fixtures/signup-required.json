@@ -1,0 +1,8 @@
+{
+ "type": "https://spectrelo.com/problems/signup_required",
+ "title": "Create your Spectrelo account",
+ "status": 409,
+ "code": "signup_required",
+ "email": "new@example.com",
+ "name": "Nadia"
+}

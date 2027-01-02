@@ -1,0 +1,87 @@
+# Runs in the public build project, branch "native" (mobile/ios-native/scripts/publish.sh puts it there).
+# Makes an unsigned IPA (signed when it is installed) and pictures and a video from the simulator, with made-up data only.
+name: native
+on:
+  push:
+    branches: [native, native-check]
+permissions:
+  contents: read
+concurrency:
+  group: ${{ github.ref_name }}
+  cancel-in-progress: true
+# Two Macs, not six: free ones are few, and a job that finds none within 15 minutes is dropped. The app file is made and
+# put away first, so it is there while the tests still run.
+jobs:
+  # Code that was never compiled goes here first: one Mac, no pictures, and the tests' own run is left alone.
+  check:
+    if: github.ref_name == 'native-check'
+    runs-on: macos-latest
+    timeout-minutes: 45
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@v4
+      - name: App and its tests compile
+        run: |
+          xcodebuild build-for-testing -project Spectrelo.xcodeproj -scheme Spectrelo -configuration Debug -destination 'generic/platform=iOS Simulator' \
+            -derivedDataPath build ONLY_ACTIVE_ARCH=YES ARCHS=arm64 COMPILER_INDEX_STORE_ENABLE=NO CODE_SIGNING_ALLOWED=NO SWIFT_COMPILATION_MODE=wholemodule OTHER_SWIFT_FLAGS='$(inherited) -continue-building-after-errors' > build.log 2>&1 && echo "compiled" \
+            || { grep -E "error:" build.log | sed 's#.*/ios/##' | sort -u | head -150; tail -8 build.log; exit 1; }
+          grep -E "warning:" build.log | grep -E "/(App|SpectreloCore|UITests)/" | sed 's#.*/spectrelo-ios/##' | sort -u | head -40 || true
+  # Beside it, on a Mac of its own, so neither waits for the other.
+  core:
+    if: github.ref_name == 'native-check'
+    runs-on: macos-latest
+    timeout-minutes: 30
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@v4
+      - name: Core tests
+        run: |
+          set -o pipefail
+          (cd SpectreloCore && swift test > ../core.log 2>&1) || { grep -E "error:|✘|failed" core.log | sort -u | head -80; tail -5 core.log; exit 1; }
+          tail -3 core.log
+  native:
+    if: github.ref_name == 'native'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: "27", on: xcode-27, xcode: Xcode_27.2, parts: scroll }
+          - { name: "26", on: macos-latest, xcode: Xcode_26.6, parts: pictures scroll }
+    name: iOS ${{ matrix.name }}
+    runs-on: ${{ matrix.on }}
+    timeout-minutes: 170
+    env:
+      DEVELOPER_DIR: /Applications/${{ matrix.xcode }}.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@v4
+      - name: App for a phone
+        run: |
+          set -euo pipefail
+          xcodebuild -project Spectrelo.xcodeproj -scheme Spectrelo -configuration Release -sdk iphoneos -destination 'generic/platform=iOS' \
+            -derivedDataPath build CURRENT_PROJECT_VERSION=${{ github.run_number }} CODE_SIGNING_ALLOWED=NO > build.log 2>&1 \
+            || { grep -E "error:|BUILD FAILED" build.log | sort -u | head -60; tail -15 build.log; exit 1; }
+          grep -E "warning:" build.log | grep -E "/(App|SpectreloCore)/" | sort -u | head -30 || true
+          APP=build/Build/Products/Release-iphoneos/Spectrelo.app
+          /usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' -c 'Print CFBundleShortVersionString' -c 'Print CFBundleVersion' -c 'Print DTSDKName' "$APP/Info.plist"
+          test -s "$APP/Kalpurush.ttf" && test -s "$APP/Amiri-Regular.ttf" && test -s "$APP/motivation.json" && test -d "$APP/bn.lproj" && test -d "$APP/ar.lproj"
+          mkdir -p ipa/Payload && cp -R "$APP" ipa/Payload/
+          (cd ipa && zip -qry -9 Spectrelo.ipa Payload && rm -rf Payload && ls -lh)
+      - uses: actions/upload-artifact@v4
+        with: { name: "ipa-${{ matrix.name }}", path: ipa/*.ipa, retention-days: 7, compression-level: 0 }
+      - name: Core tests
+        # A failure here is told at once and turns the run red at the end; the pictures are still made.
+        run: |
+          (cd SpectreloCore && swift test > ../core.log 2>&1) || { touch core.bad; echo "CORE TESTS FAILED"; grep -E "error:|✘|failed" core.log | sort -u | head -80; }
+          tail -3 core.log
+      - name: Pictures and tests
+        run: |
+          bad=0; [ ! -e core.bad ] || bad=1; mkdir -p all
+          for part in ${{ matrix.parts }}; do rm -rf out; bash scripts/previews.sh $part || bad=1; mv out all/$part || true; done
+          # The same tests on an iPad, for the eyes only: what fails there is read from its log.
+          if [ "${{ matrix.name }}" = 26 ] && grep -q 'PAD="[^"]' previews.plan; then . ./previews.plan; rm -rf out; PAD=yes ONLY="$PAD" bash scripts/previews.sh scroll || true; mv out all/pad || true; fi
+          exit $bad
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: "seen-${{ matrix.name }}", path: all, retention-days: 3 }
